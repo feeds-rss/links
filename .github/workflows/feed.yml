@@ -1,4 +1,4 @@
-build_ph_feed.pyname: Build Product Hunt Feed
+name: Build Product Hunt Feed
 
 on:
   schedule:
