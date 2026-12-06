@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Product Hunt — معرفی ابزارهای جدید (محتوای کامل)</title>
+    <link>https://www.producthunt.com</link>
+    <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
+    <language>fa</language>
+    <lastBuildDate>Sun, 06 Dec 2026 08:55:53 +0000</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>the kluc: Key, BPM and loudness for DJs, offline on Mac and Windows</title>
+      <link>https://www.producthunt.com/posts/the-kluc</link>
+      <guid isPermaLink="false">ph-1337063</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Key, BPM and loudness for DJs, offline on Mac and Windows</description>
+      <content:encoded><![CDATA[<p><b>Key, BPM and loudness for DJs, offline on Mac and Windows</b></p><p><img src="https://ph-files.imgix.net/040d9ad4-1684-4b09-bb7d-317e5018e470.svg?auto=format&amp;fit=max&amp;w=800" alt="the kluc"/></p><p>Before every gig I did the same chores in three or four separate tools: one to find the key, one to even out loudness, a spectrum viewer to catch "lossless" files that were really MP3s.</p><p>Didn't like the flow. So I built the kluc.</p><p>It finds key, BPM, energy, loudness and true peaks for every track in a folder, then writes them into rekordbox, Serato, Traktor and Engine DJ. Everything runs offline on your Mac or Windows PC. 30-day free trial, 30 € once.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://thekluc.app">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/the-kluc">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B: The first open-weight Qwen4 model built for local setups</title>
+      <link>https://www.producthunt.com/posts/qwen4-35b-a3b</link>
+      <guid isPermaLink="false">ph-1342770</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>The first open-weight Qwen4 model built for local setups</description>
+      <content:encoded><![CDATA[<p><b>The first open-weight Qwen4 model built for local setups</b></p><p><img src="https://ph-files.imgix.net/059074b6-4385-452b-b591-c087534c8a19.avif?auto=format&amp;fit=max&amp;w=800" alt="Qwen4-35B-A3B"/></p><p>Qwen4-35B-A3B brings the Qwen4 architecture to local hardware with just 3B active parameters, native 1M-token context, image and video understanding, and tool calling. Released under Apache 2.0 with day-one support from popular inference engines.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/qwen4-35b-a3b">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Spelly: See where your pronunciation goes wrong, and how to fix it</title>
+      <link>https://www.producthunt.com/posts/spelly</link>
+      <guid isPermaLink="false">ph-1329293</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>See where your pronunciation goes wrong, and how to fix it</description>
+      <content:encoded><![CDATA[<p><b>See where your pronunciation goes wrong, and how to fix it</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/b5ad8159-83de-434b-a329-e21b96af0158/fd868e6596be67459e761e9008077a608c08394dd8fbe40b4c951f376d2ab893.png?auto=format&amp;fit=max&amp;w=800" alt="Spelly"/></p><p>Most pronunciation apps are chatbots that talk back, or a score that never says what went wrong. Spelly tells you where your mistake is and how to fix it. Say any sentence and see every sound: which ones came out right, what you said instead, and how to place your tongue and lips, with an animated mouth and tongue. Our model listens to sounds, not words, so it is not tied to one language: 7 languages today, more on the way. A guided path then trains exactly the sounds you get wrong.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://spelly.ch">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/spelly">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>HideTheRest: Hide, blur or black out any part of your Mac screen.</title>
+      <link>https://www.producthunt.com/posts/hidetherest</link>
+      <guid isPermaLink="false">ph-1341627</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Hide, blur or black out any part of your Mac screen.</description>
+      <content:encoded><![CDATA[<p><b>Hide, blur or black out any part of your Mac screen.</b></p><p><img src="https://ph-files.imgix.net/53273f1a-3c48-49b0-a0b1-e781a5b0b72c.png?auto=format&amp;fit=max&amp;w=800" alt="HideTheRest"/></p><p>A macOS app that hides the distracting parts of any app, without closing it or changing how you work. Feeds, chats, ads and private info disappear. The video, doc or call you need stays put.</p><p>• Hide what you draw, or Focus on it and shade the rest</p><p>• Black out, blur or dim, per box</p><p>• Boxes move and resize with their window</p><p>• Resize boxes by the edge, like a window</p><p>• Block Clicks on shades</p><p>• Saved layouts, one click to switch</p><p>• Each window, desktop, & display get their own shades</p><p>• No permissions</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://hidetherest.com/">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/hidetherest">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>PandaProbe: Help your agents make fewer mistakes.</title>
+      <link>https://www.producthunt.com/posts/pandaprobe-3</link>
+      <guid isPermaLink="false">ph-1343080</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 -0800</pubDate>
+      <description>Help your agents make fewer mistakes.</description>
+      <content:encoded><![CDATA[<p><b>Help your agents make fewer mistakes.</b></p><p><img src="https://ph-files.imgix.net/f5339686-1109-41f4-b263-628fb64ebad6.png?auto=format&amp;fit=max&amp;w=800" alt="PandaProbe"/></p><p>PandaProbe records what happened, evaluates what worked, and helps your agent learn from mistakes by proposing revisions to its own operating rules, while your checks decide what it keeps.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://www.pandaprobe.com/">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/pandaprobe-3">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>musicrank: Every streaming chart, added up into one</title>
+      <link>https://www.producthunt.com/posts/musicrank</link>
+      <guid isPermaLink="false">ph-1327578</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Every streaming chart, added up into one</description>
+      <content:encoded><![CDATA[<p><b>Every streaming chart, added up into one</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/35e877ea-9c1c-43af-9479-9c65936bec10/d11492daa8cb9513106a844aec45c26808ff2cb6c12be010873b12941480156f.png?auto=format&amp;fit=max&amp;w=800" alt="musicrank"/></p><p>See how any song is doing on every streaming chart at once. musicrank joins 756 daily charts from Spotify, YouTube, Apple Music, Shazam, Deezer, Billboard and six more, in 168 countries, into one page per song, artist and album, and one chart per country. Free, with no account.</p><p>For chart fans, labels and music writers: follow a song and get an email when it reaches a new country, a new peak or number one. History back to 2017.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://musicrank.org">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/musicrank">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Human Required: Human Required is a Mac focus app for AI coding</title>
+      <link>https://www.producthunt.com/posts/human-required</link>
+      <guid isPermaLink="false">ph-1329417</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Human Required is a Mac focus app for AI coding</description>
+      <content:encoded><![CDATA[<p><b>Human Required is a Mac focus app for AI coding</b></p><p><img src="https://ph-files.imgix.net/bdbe6d6e-30e2-42f3-9340-688c9b1e5971.png?auto=format&amp;fit=max&amp;w=800" alt="Human Required"/></p><p>When your coding agent needs you, Human Required pauses the sites and Mac apps you choose. It watches supported local Codex and Claude Code sessions, so you can browse while your agent works and get back to it when it needs input or finishes. Set your own blocking rules for Chrome, Safari, and macOS apps. Requires macOS 15 or later.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://humanrequired.app">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/human-required">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Spyfolio: SaaS competitor analysis with 48-hour email updates</title>
+      <link>https://www.producthunt.com/posts/spyfolio</link>
+      <guid isPermaLink="false">ph-1345312</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>SaaS competitor analysis with 48-hour email updates</description>
+      <content:encoded><![CDATA[<p><b>SaaS competitor analysis with 48-hour email updates</b></p><p><img src="https://ph-files.imgix.net/5f20d645-b8dd-4924-a219-76435a8e4cbf.svg?auto=format&amp;fit=max&amp;w=800" alt="Spyfolio"/></p><p>Spyfolio is a free AI competitor analysis tool for SaaS founders. Get an email every 48 hours highlighting what changed.</p><p>• Discover competitors from your website.</p><p>• Compare two rivals side by side on pricing, plan limits, features, integrations, trials, and hiring.</p><p>• Verify findings with public sources.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://spyfolio.tech">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/spyfolio">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Where Did I Go? Travel Recap: Your photos already know every country you've been</title>
+      <link>https://www.producthunt.com/posts/where-did-i-go-travel-recap</link>
+      <guid isPermaLink="false">ph-1335268</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your photos already know every country you've been</description>
+      <content:encoded><![CDATA[<p><b>Your photos already know every country you've been</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/dfe2ef61-6791-422c-92f5-f23178bb1885/5912f721ffdf3048a3c842a45b6938d32813d21cb18923a473a3c53b03042ad0.png?auto=format&amp;fit=max&amp;w=800" alt="Where Did I Go? Travel Recap"/></p><p>No tapping countries one by one. Where Did I Go reads where your photos were taken and finds every country, region and trip you've been on. Photos are processed on your iPhone and never uploaded. No travel photos yet? Tap "See sample trips" on the first screen to see what it can do. Plus (yearly, monthly, or one-time Lifetime): full recaps of every year, every trip replay, 1080p videos without watermark, and a trip photo book PDF.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://apps.apple.com/app/id6829398533">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/where-did-i-go-travel-recap">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>dl.new: A router with a flat bill for your coding agent</title>
+      <link>https://www.producthunt.com/posts/dl-new</link>
+      <guid isPermaLink="false">ph-1330050</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A router with a flat bill for your coding agent</description>
+      <content:encoded><![CDATA[<p><b>A router with a flat bill for your coding agent</b></p><p><img src="https://ph-files.imgix.net/8fd48301-1923-45ee-9849-093de58cad58.png?auto=format&amp;fit=max&amp;w=800" alt="dl.new"/></p><p>One key routes the coding agent you already use (Claude Code, Codex, OpenCode, Cline and more) to DeepSeek, Kimi, GLM and Hy4 on one weekly budget, any mix. No per-token bill, no overage. Plans from $7, free tier with no card.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://dl.new">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/dl-new">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google Pillowfort: Google's AI canvas to sketch, build and edit playable games</title>
+      <link>https://www.producthunt.com/posts/google-pillowfort</link>
+      <guid isPermaLink="false">ph-1342788</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Google's AI canvas to sketch, build and edit playable games</description>
+      <content:encoded><![CDATA[<p><b>Google's AI canvas to sketch, build and edit playable games</b></p><p><img src="https://ph-files.imgix.net/f27f20c5-816f-4210-bbfa-8bdf797ffa3b.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Google Pillowfort"/></p><p>Pillowfort is Google Labs' experimental AI canvas for creating playable 2D and 3D games. Start with an idea, your own sketches, or an existing game. Pause gameplay and circle, draw, or comment directly on the screen to make changes. Powered by Gemini 4, Pillowfort handles coding and asset generation while you shape the gameplay, art, and mechanics. Share your game, remix others' creations, or export your entire project.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://labs.google.com/pillowfort/">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/google-pillowfort">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nibbu: A Dynamic Island for every Mac, with Claude Code inside</title>
+      <link>https://www.producthunt.com/posts/nibbu</link>
+      <guid isPermaLink="false">ph-1328612</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A Dynamic Island for every Mac, with Claude Code inside</description>
+      <content:encoded><![CDATA[<p><b>A Dynamic Island for every Mac, with Claude Code inside</b></p><p><img src="https://ph-files.imgix.net/d1543bc1-a379-4a29-a138-406e3ef0d46c.svg?auto=format&amp;fit=max&amp;w=800" alt="Nibbu"/></p><p>Nibbu turns the MacBook notch into a Dynamic Island for every Mac. Music, timers, calls, AirDrop and Claude Code or Codex requests grow out of the notch, with Allow and Deny. Drop files on it, lock apps with Touch ID, and float it on Macs without a notch.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://nibbu.online/?utm_source=producthunt&amp;utm_medium=launch">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/nibbu">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>2026 Year in Code: Your coding year summarized with GitHub Wrapped</title>
+      <link>https://www.producthunt.com/posts/2026-year-in-code</link>
+      <guid isPermaLink="false">ph-1338542</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your coding year summarized with GitHub Wrapped</description>
+      <content:encoded><![CDATA[<p><b>Your coding year summarized with GitHub Wrapped</b></p><p><img src="https://ph-files.imgix.net/6f6fb48a-b3a1-4aef-a987-ed1240897341.svg?auto=format&amp;fit=max&amp;w=800" alt="2026 Year in Code"/></p><p>GitHub Wrapped is back for 2026. Type your GitHub username and get your year in code as a short story: commits, longest streak, best month and day, stars, top languages, your rank and your power level. Then download a share card in 4 styles and 5 colours. No sign-in and no permissions: it only reads what is already public on your profile. Free and unofficial.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://git-wrapped.com/2026">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/2026-year-in-code">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TixSight: Know what your tickets are worth and when to sell</title>
+      <link>https://www.producthunt.com/posts/tixsight</link>
+      <guid isPermaLink="false">ph-1320704</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Know what your tickets are worth and when to sell</description>
+      <content:encoded><![CDATA[<p><b>Know what your tickets are worth and when to sell</b></p><p><img src="https://ph-files.imgix.net/1cac0ec3-aba2-401b-95ac-1afbca9b5036.png?auto=format&amp;fit=max&amp;w=800" alt="TixSight"/></p><p>TixSight is the back office for ticket resellers. Import your sheet or forward order emails, and every show you hold gets a worth-now value, a break-even line and a SELL or HOLD call with the reasons. Profit and loss by show and month, alerts, and a read-only Claude connector. Works with your tickets on StubHub, Vivid Seats, SeatGeek, TickPick and Gametime: worth now and profit and loss after each site's fees. TixSight is not affiliated with or endorsed by these ticket sites.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://tixsight.com">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/tixsight">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rex by Superlogical: The magical, modern terminal</title>
+      <link>https://www.producthunt.com/posts/rex-by-superlogical</link>
+      <guid isPermaLink="false">ph-1343135</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>The magical, modern terminal</description>
+      <content:encoded><![CDATA[<p><b>The magical, modern terminal</b></p><p><img src="https://ph-files.imgix.net/f516a911-07f6-4f8e-a58d-eba1431605f2.webp?auto=format&amp;fit=max&amp;w=800" alt="Rex by Superlogical"/></p><p>Meet Rex. Rex is a new type of terminal that makes any machine in the world feel like localhost. Built by the makers of Ghostty, Rex is free, forever, on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. Download: superlogical.com/rex/download</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://www.superlogical.com/rex">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/rex-by-superlogical">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Taonest: Share everyday moments around the interests you love</title>
+      <link>https://www.producthunt.com/posts/taonest</link>
+      <guid isPermaLink="false">ph-1341878</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Share everyday moments around the interests you love</description>
+      <content:encoded><![CDATA[<p><b>Share everyday moments around the interests you love</b></p><p><img src="https://ph-files.imgix.net/233b30bf-f6d4-43a7-9516-95b29cb65cf8.png?auto=format&amp;fit=max&amp;w=800" alt="Taonest"/></p><p>Taonest is a social space for everyday moments and shared interests. Explore travel, music, food and more; share photos, short videos or longer stories; and turn a shared interest into a conversation. Follow creators, choose your interests to shape your feed, and translate posts when you want to read beyond your own language.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://nest.taotion.com">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/taonest">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DirectConnect: Easily transfer files between computers over USB-C</title>
+      <link>https://www.producthunt.com/posts/directconnect</link>
+      <guid isPermaLink="false">ph-1335173</guid>
+      <pubDate>Sun, 06 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Easily transfer files between computers over USB-C</description>
+      <content:encoded><![CDATA[<p><b>Easily transfer files between computers over USB-C</b></p><p><img src="https://ph-files.imgix.net/c05eb663-87bc-4ac5-9df9-87b95f78e7e4.svg?auto=format&amp;fit=max&amp;w=800" alt="DirectConnect"/></p><p>Connect two computers with a Thunderbolt or USB4 cable and each shows up in the other's Finder, File Explorer or Files, like a USB drive. No network setup, no accounts. Mac, Windows and Linux. US$15 once, free on the second computer, 3-day trial.</p><p>👍 0 رأی &nbsp;|&nbsp; 🌐 <a href="https://directconnect.app">سایت محصول</a> &nbsp;|&nbsp; <a href="https://www.producthunt.com/posts/directconnect">صفحه Product Hunt</a></p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>
