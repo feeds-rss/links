@@ -1,7 +1,23 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """ساخت فید RSS با محتوای کامل از Product Hunt (همان منبع اپ رسمی - GraphQL)"""
-import json, re, html, uuid, datetime, email.utils, sys, urllib.request, urllib.error
+import json, re, html, uuid, datetime, email.utils, sys, urllib.request, urllib.error, urllib.parse, time
+
+def gtrans(text, sl="auto", tl="fa", retries=3):
+    """ترجمه رایگان با گوگل‌ترنسلیت (بدون کلید). خطا → متن اصلی برگردانده می‌شود"""
+    if not text or not text.strip():
+        return text
+    for i in range(retries):
+        try:
+            url = ("https://translate.googleapis.com/translate_a/single"
+                   f"?client=gtx&dt=t&sl={sl}&tl={tl}&q={urllib.parse.quote(text)}")
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            d = json.loads(urllib.request.urlopen(req, timeout=45).read())
+            return "".join(x[0] for x in d[0] if x and x[0])
+        except Exception as e:
+            print(f"gtrans retry {i+1}: {e}", file=sys.stderr)
+            time.sleep(2 * (i + 1))
+    return text  # fallback: انگلیسی
 
 CLIENT_ID = "5f86f84b0c3c70318e1f635ec420c68147638614a2e234d92df2544f1bb3278b"
 CLIENT_SECRET = "da2e6eef240714930f179b5bce1289d2bf055351f3d2f3652d741f0ff396a15f"
@@ -101,7 +117,10 @@ def build_item(post, detail):
     name = post.get("name") or detail.get("name") or ""
     tagline = post.get("tagline") or detail.get("tagline") or ""
     md = ((detail.get("formattedDescription") or {}).get("markdown")) or ""
-    body_html = md_to_html(md)
+    # ترجمه فارسی با گوگل‌ترنسلیت رایگان (نام محصول به‌صورت برند حفظ می‌شود)
+    tagline_fa = gtrans(tagline)
+    md_fa = gtrans(md)
+    body_html = md_to_html(md_fa)
     votes = detail.get("votesCount") or post.get("votesCount") or 0
     slug = post.get("slug") or detail.get("slug") or ""
     ph_url = f"https://www.producthunt.com/posts/{slug}"
@@ -125,16 +144,15 @@ def build_item(post, detail):
         if l.get("primaryLink"):
             website = l.get("url") or ""; break
 
-    content = f"<p><b>{esc(tagline)}</b></p>"
+    content = f"<p><b>{esc(tagline_fa)}</b></p>"
     if img:
         content += f'<p><img src="{esc(img)}" alt="{esc(name)}"/></p>'
     content += body_html
-    content += f"<p>👍 {votes} رأی</p>"
     if website:
-        content += f'<p>🌐 سایت محصول:<br/>{esc(website)}</p>'
+        content += f'<p>{esc(website)}</p>'
 
     return f"""    <item>
-      <title>{esc(name)}: {esc(tagline)}</title>
+      <title>{esc(name)}: {esc(tagline_fa)}</title>
       <link>{esc(website or ph_url)}</link>
       <guid isPermaLink="false">ph-{post.get('id') or detail.get('id')}</guid>
       <pubDate>{pub}</pubDate>
