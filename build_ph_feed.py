@@ -129,14 +129,13 @@ def build_item(post, detail):
     if img:
         content += f'<p><img src="{esc(img)}" alt="{esc(name)}"/></p>'
     content += body_html
-    content += f'<p>👍 {votes} رأی &nbsp;|&nbsp; '
+    content += f"<p>👍 {votes} رأی</p>"
     if website:
-        content += f'🌐 <a href="{esc(website)}">سایت محصول</a> &nbsp;|&nbsp; '
-    content += f'<a href="{esc(ph_url)}">صفحه Product Hunt</a></p>'
+        content += f'<p>🌐 سایت محصول:<br/>{esc(website)}</p>'
 
     return f"""    <item>
       <title>{esc(name)}: {esc(tagline)}</title>
-      <link>{esc(ph_url)}</link>
+      <link>{esc(website or ph_url)}</link>
       <guid isPermaLink="false">ph-{post.get('id') or detail.get('id')}</guid>
       <pubDate>{pub}</pubDate>
       <description>{esc(tagline)}</description>
