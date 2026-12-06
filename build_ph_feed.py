@@ -74,9 +74,10 @@ def post_detail(tok, post_id):
     return d.get("post") or {}
 
 def md_to_html(md):
-    """تبدیل ساده مارک‌داون به HTML (پاراگراف، بولت، بولد)"""
+    """تبدیل ساده مارک‌داون به HTML (پاراگراف، بولت، بولد) + علامت راست‌چین برای تلگرام"""
     if not md: return ""
     md = md.replace("\r", "")
+    RLM = "\u200f"  # right-to-left mark
     out, buf = [], []
     for line in md.split("\n"):
         l = line.strip()
@@ -90,9 +91,9 @@ def md_to_html(md):
         l = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", l)
         l = re.sub(r"`([^`]+)`", r"<code>\1</code>", l)
         if l.startswith(("- ", "* ")):
-            out.append("<li>" + l[2:] + "</li>")
+            out.append("<li>" + RLM + l[2:] + "</li>")
         else:
-            buf.append(l)
+            buf.append(RLM + l)
     if buf: out.append("<p>" + " ".join(buf) + "</p>")
     html_out = ""
     in_ul = False
@@ -122,6 +123,7 @@ def build_item(post, detail):
     md_fa = gtrans(md)
     body_html = md_to_html(md_fa)
     votes = detail.get("votesCount") or post.get("votesCount") or 0
+    RLM_TAG = "\u200f"  # right-to-left mark برای راست‌چین شدن در تلگرام
     slug = post.get("slug") or detail.get("slug") or ""
     ph_url = f"https://www.producthunt.com/posts/{slug}"
     created = detail.get("createdAt") or post.get("createdAt")
@@ -144,7 +146,7 @@ def build_item(post, detail):
         if l.get("primaryLink"):
             website = l.get("url") or ""; break
 
-    content = f"<p><b>{esc(tagline_fa)}</b></p>"
+    content = f"<p>{RLM_TAG}<b>{esc(tagline_fa)}</b></p>"
     if img:
         content += f'<p><img src="{esc(img)}" alt="{esc(name)}"/></p>'
     content += body_html
@@ -152,7 +154,7 @@ def build_item(post, detail):
         content += f'<p>{esc(website)}</p>'
 
     return f"""    <item>
-      <title>{esc(name)}: {esc(tagline_fa)}</title>
+      <title>{esc(name)}: {RLM_TAG}{esc(tagline_fa)}</title>
       <link>{esc(website or ph_url)}</link>
       <guid isPermaLink="false">ph-{post.get('id') or detail.get('id')}</guid>
       <pubDate>{pub}</pubDate>
