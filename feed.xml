@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:37:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:06:22 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Featurebase: ‏All your customer-facing tools in one place</title>
@@ -14,6 +14,14 @@
       <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
       <description>All your customer-facing tools in one place</description>
       <content:encoded><![CDATA[<p>‏<b>All your customer-facing tools in one place</b></p><p><img src="https://ph-files.imgix.net/24d110ef-3a61-4027-8e14-a75a1d418bd8.png?auto=format&amp;fit=max&amp;w=800" alt="Featurebase"/></p><p>‏Your support, docs, and feedback, finally in one app. Built for modern software teams.</p><p>‏Featurebase replaces Intercom, Mintlify, Customer.io, and Canny with one platform and one bill.</p><p>‏Fibi AI Agent resolves up to 80% of support across 8+ channels, including chat, email, Slack, WhatsApp, and more. Your inbox, help center, API docs, feedback, product tours, and drip campaigns all run on the same customer data.</p><p>‏Trusted by 1,700+ companies, including Polymarket, n8n, and Raycast. Free to start 💫</p><p>https://www.featurebase.app</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Human Context MCP: ‏Insights &amp; icebreakers for every contact from Socialprofiler</title>
+      <link>https://mcp.socialprofiler.com</link>
+      <guid isPermaLink="false">ph-1336386</guid>
+      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Insights &amp; icebreakers for every contact from Socialprofiler</description>
+      <content:encoded><![CDATA[<p>‏<b>Insights &amp; icebreakers for every contact from Socialprofiler</b></p><p><img src="https://ph-files.imgix.net/f90a7d28-9ba3-4ef8-871c-c80f04d6bb07.png?auto=format&amp;fit=max&amp;w=800" alt="Human Context MCP"/></p><p>‏Your CRM know names and titles. Socialprofiler helps AI agents understand the people behind them. Enrich contacts with executive summaries, icebreakers, topics to avoid, common ground and potential red flags.</p><p>‏Personalize outreach using social context from Instagram, Facebook, TikTok and X inside ChatGPT, Claude and any MCP-compatible agents and CRM workflows. Find people by name, job, username or U.S. phone; discover hidden truths in our interactive deep dives.</p><p>https://mcp.socialprofiler.com</p>]]></content:encoded>
     </item>
     <item>
       <title>Gemini 4 Live &amp; Live Translate: ‏Faster live voice AI and speech translation in 70+ languages</title>
@@ -30,14 +38,6 @@
       <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
       <description>Open-source, self-hostable Figma-compatible design workspace</description>
       <content:encoded><![CDATA[<p>‏<b>Open-source, self-hostable Figma-compatible design workspace</b></p><p><img src="https://ph-files.imgix.net/ad40c452-af85-4d51-bf50-9a7ae55e8dbd.svg?auto=format&amp;fit=max&amp;w=800" alt="OpenPencil"/></p><p>‏Opens and saves .fig files, and copies and pastes with Figma both ways. Animate frames on a Motion timeline and export interactive React or Vue components with CSS or Tailwind. Write specs in Markdown with live components and tokens. Turn any web page into editable layers. Run Claude Code and Codex on the canvas with their own cursors, or any agent over MCP. Edit together peer to peer with voice, no account needed. Desktop for macOS, Windows, and Linux.</p><p>https://openpencil.dev</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Human Context MCP: ‏Insights &amp; icebreakers for every contact from Socialprofiler</title>
-      <link>https://mcp.socialprofiler.com</link>
-      <guid isPermaLink="false">ph-1336386</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Insights &amp; icebreakers for every contact from Socialprofiler</description>
-      <content:encoded><![CDATA[<p>‏<b>Insights &amp; icebreakers for every contact from Socialprofiler</b></p><p><img src="https://ph-files.imgix.net/f90a7d28-9ba3-4ef8-871c-c80f04d6bb07.png?auto=format&amp;fit=max&amp;w=800" alt="Human Context MCP"/></p><p>‏Your CRM know names and titles. Socialprofiler helps AI agents understand the people behind them. Enrich contacts with executive summaries, icebreakers, topics to avoid, common ground and potential red flags.</p><p>‏Personalize outreach using social context from Instagram, Facebook, TikTok and X inside ChatGPT, Claude and any MCP-compatible agents and CRM workflows. Find people by name, job, username or U.S. phone; discover hidden truths in our interactive deep dives.</p><p>https://mcp.socialprofiler.com</p>]]></content:encoded>
     </item>
     <item>
       <title>axel.md: ‏Agent orchestration in the terminal, designed for Rex</title>
@@ -64,20 +64,20 @@
       <content:encoded><![CDATA[<p>‏<b>A 4M-token reasoning model for long documents and code</b></p><p><img src="https://ph-files.imgix.net/74e8cf39-0f18-4406-ba39-54bc7b752944.jpeg?auto=format&amp;fit=max&amp;w=800" alt="SubQ Savant"/></p><p>‏SubQ Savant is a reasoning model from Subquadratic with a 4 million-token context window, built to work across large codebases, financial documents and many sources at once. Per Subquadratic, it scores 92.6 on RULER at 4M tokens and 84.5 on AA-LCR, and generates 386 output tokens per second. It runs through an OpenAI-compatible, pay-as-you-go API at $0.10 per million input tokens and $0.50 per million output tokens.</p><p>https://subq.ai/introducing-subq-savant</p>]]></content:encoded>
     </item>
     <item>
-      <title>Postproxy Ads: ‏Boost posts and run ad campaigns via API or your agent</title>
-      <link>https://postproxy.dev/product/ads</link>
-      <guid isPermaLink="false">ph-1340495</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Boost posts and run ad campaigns via API or your agent</description>
-      <content:encoded><![CDATA[<p>‏<b>Boost posts and run ad campaigns via API or your agent</b></p><p><img src="https://ph-files.imgix.net/a8244f12-37e3-4e09-80b4-50c2ba47320d.png?auto=format&amp;fit=max&amp;w=800" alt="Postproxy Ads"/></p><p>‏Postproxy Ads lets you create and manage paid campaigns on Meta, Google Ads, Pinterest, TikTok, X and ChatGPT through one API, or from your AI agent over MCP. Boost a published post in one call, or build campaigns, ad sets and ads with your own targeting, keywords and creative. Pull spend, CTR, CPC, ROAS and conversions under the same names on every network. Connect your ad accounts and keep the API key and MCP server you already use for posts, comments and DMs.</p><p>https://postproxy.dev/product/ads</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Index for Mac: ‏A Finder that finds things for you</title>
       <link>https://index.bzgapps.com</link>
       <guid isPermaLink="false">ph-1346193</guid>
       <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
       <description>A Finder that finds things for you</description>
       <content:encoded><![CDATA[<p>‏<b>A Finder that finds things for you</b></p><p><img src="https://ph-files.imgix.net/fb1e7051-9288-4e50-8a2a-568542687f19.png?auto=format&amp;fit=max&amp;w=800" alt="Index for Mac"/></p><p>‏Index is a Finder for your Mac that finds things for you. Describe a file and it's there, even if it's named IMG\_4802. Ask "What's my VIN?" and the answer comes straight from your own files. The magical part: Index makes its own folders, called Spaces, that organize themselves around your work and act like any other folder on your Mac. Use the AI you already have (a ChatGPT plan, or an OpenAI or Claude key), or none at all.</p><p>https://index.bzgapps.com</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Postproxy Ads: ‏Boost posts and run ad campaigns via API or your agent</title>
+      <link>https://postproxy.dev/product/ads</link>
+      <guid isPermaLink="false">ph-1340495</guid>
+      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Boost posts and run ad campaigns via API or your agent</description>
+      <content:encoded><![CDATA[<p>‏<b>Boost posts and run ad campaigns via API or your agent</b></p><p><img src="https://ph-files.imgix.net/a8244f12-37e3-4e09-80b4-50c2ba47320d.png?auto=format&amp;fit=max&amp;w=800" alt="Postproxy Ads"/></p><p>‏Postproxy Ads lets you create and manage paid campaigns on Meta, Google Ads, Pinterest, TikTok, X and ChatGPT through one API, or from your AI agent over MCP. Boost a published post in one call, or build campaigns, ad sets and ads with your own targeting, keywords and creative. Pull spend, CTR, CPC, ROAS and conversions under the same names on every network. Connect your ad accounts and keep the API key and MCP server you already use for posts, comments and DMs.</p><p>https://postproxy.dev/product/ads</p>]]></content:encoded>
     </item>
     <item>
       <title>Morrow - Company Brain / Company OS: ‏One brain for your company's people and AI agents</title>
@@ -104,20 +104,20 @@
       <content:encoded><![CDATA[<p>‏<b>Open-source software factory: from ticket to reviewed PR</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/f1b49031-9738-439c-9167-6d76964c7362/f25760f7643e1d8a8fdec2226965809cc5984abef8d4f1974371585da4b00bee.png?auto=format&amp;fit=max&amp;w=800" alt="Cruise"/></p><p>‏Cruise is an open-source, self-hosted software factory. It takes a task from the ticket to a reviewed pull request in five phases: Research, Design, Plan, Implement and Review. Each phase is a Claude Code, Codex or Gemini CLI session that leaves a document you can read. Approve every phase yourself or let Autopilot run them; a person still approves the pull request. Built by Synder's engineering team, who use it every day.</p><p>https://trycruise.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Alesia: ‏On-device AI Firewall for Agents, Data &amp; Shadow AI</title>
-      <link>https://getalesia.com</link>
-      <guid isPermaLink="false">ph-1341048</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>On-device AI Firewall for Agents, Data &amp; Shadow AI</description>
-      <content:encoded><![CDATA[<p>‏<b>On-device AI Firewall for Agents, Data &amp; Shadow AI</b></p><p><img src="https://ph-files.imgix.net/c8500106-1b19-427a-8fab-807856e4dedd.png?auto=format&amp;fit=max&amp;w=800" alt="Alesia"/></p><p>‏Block dangerous coding agent commands, mask secrets before they leave your device and restore them automatically in AI replies, and spot shadow AI across your stack. Alesia runs locally across your browser, native apps, IDE, and CLI for 100+ AI providers, with policies and metadata-only visibility in your dashboard and zero prompts sent to our servers. Free forever up to 10 users.</p><p>https://getalesia.com</p>]]></content:encoded>
-    </item>
-    <item>
       <title>JetBrains Air in IDEs: ‏Use your agents. Keep your IDE.</title>
       <link>https://www.jetbrains.com/air/ides/?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=jetbrains-air-in-ides</link>
       <guid isPermaLink="false">ph-1331833</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 -0800</pubDate>
       <description>Use your agents. Keep your IDE.</description>
       <content:encoded><![CDATA[<p>‏<b>Use your agents. Keep your IDE.</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/91185653-b76b-4c50-bf3e-c2ff0845f850/6c2ad6dfddeb3c6e0cff6f3615a56da7e01508248cb5175496e1a4c51e4f545a.webp?auto=format&amp;fit=max&amp;w=800" alt="JetBrains Air in IDEs"/></p><p>‏Air in IDEs is JetBrains workspace for working with AI Agents in the IDE. Bring your coding agents and subscriptions you already use into the IDE, and own what ships.</p><p>https://www.jetbrains.com/air/ides/?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=jetbrains-air-in-ides</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alesia: ‏On-device AI Firewall for Agents, Data &amp; Shadow AI</title>
+      <link>https://getalesia.com</link>
+      <guid isPermaLink="false">ph-1341048</guid>
+      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
+      <description>On-device AI Firewall for Agents, Data &amp; Shadow AI</description>
+      <content:encoded><![CDATA[<p>‏<b>On-device AI Firewall for Agents, Data &amp; Shadow AI</b></p><p><img src="https://ph-files.imgix.net/c8500106-1b19-427a-8fab-807856e4dedd.png?auto=format&amp;fit=max&amp;w=800" alt="Alesia"/></p><p>‏Block dangerous coding agent commands, mask secrets before they leave your device and restore them automatically in AI replies, and spot shadow AI across your stack. Alesia runs locally across your browser, native apps, IDE, and CLI for 100+ AI providers, with policies and metadata-only visibility in your dashboard and zero prompts sent to our servers. Free forever up to 10 users.</p><p>https://getalesia.com</p>]]></content:encoded>
     </item>
     <item>
       <title>Miga: ‏Turn TikTok and Instagram recipes into real recipes</title>
@@ -128,20 +128,20 @@
       <content:encoded><![CDATA[<p>‏<b>Turn TikTok and Instagram recipes into real recipes</b></p><p><img src="https://ph-files.imgix.net/b4401100-a893-4c7a-abed-1926620b4190.png?auto=format&amp;fit=max&amp;w=800" alt="Miga"/></p><p>‏Share a TikTok, Reel or YouTube video and Miga's AI writes the recipe: ingredients, amounts and steps, even when nothing is written down. Plan your week, build the grocery list and cook step by step. iPhone, free trial.</p><p>https://getmiga.app/en/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Virtual Audio Cable: ‏Record, route and mix audio between Windows apps</title>
-      <link>https://vac.muzychenko.net</link>
-      <guid isPermaLink="false">ph-1346337</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Record, route and mix audio between Windows apps</description>
-      <content:encoded><![CDATA[<p>‏<b>Record, route and mix audio between Windows apps</b></p><p><img src="https://ph-files.imgix.net/cf8d4715-9380-4fe5-ba8d-3d8e8853d40d.png?auto=format&amp;fit=max&amp;w=800" alt="Virtual Audio Cable"/></p><p>‏VAC connects Windows audio applications to each other, allowing them to share sounds in real time. It can be used to record sounds from apps, to send sounds to apps, and to create sound processing chains of apps. Supports many virtual cables (audio pipes) to run independent audio paths at once. Highly configurable, allows you to achieve bit-perfect transfer and ultra-low latency.</p><p>‏Works in various scenarios, with popular audio apps like Discord and OBS, with DAWs, and with any other audio app.</p><p>https://vac.muzychenko.net</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Opaline: ‏Local analytics for Claude Code, Codex and Antigravity</title>
       <link>https://github.com/evrendom/opaline</link>
       <guid isPermaLink="false">ph-1346519</guid>
       <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
       <description>Local analytics for Claude Code, Codex and Antigravity</description>
       <content:encoded><![CDATA[<p>‏<b>Local analytics for Claude Code, Codex and Antigravity</b></p><p><img src="https://ph-files.imgix.net/15465b6c-c07b-4753-923e-8c72b94e44e2.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Opaline"/></p><p>‏Opaline is a free, open-source desktop app for macOS and Linux that gives you local analytics for Claude Code, Codex and Antigravity. It reads the sessions your agents already save locally and shows your weekly limit in the Dock, what sessions cost, where agents got stuck, how they use MCPs and skills, nested subagent runs and every file touched. Everything runs locally with its own server, Postgres and ClickHouse. No account, no telemetry.</p><p>https://github.com/evrendom/opaline</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>numen: ‏A proactive AI assistant without an app</title>
+      <link>https://www.heynumen.co</link>
+      <guid isPermaLink="false">ph-1343753</guid>
+      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A proactive AI assistant without an app</description>
+      <content:encoded><![CDATA[<p>‏<b>A proactive AI assistant without an app</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/71603b62-fc39-4b76-8f1d-2c6f80e59009/3b06143563958d8f15766a9b44e13cd6e19d4d6f14b142d538ba48d675ddfaaf.jpeg?auto=format&amp;fit=max&amp;w=800" alt="numen"/></p><p>‏Built for anyone exhausted by tabs, inboxes, and prompt boxes. numen has no app. It sits quietly at the top of your Mac, taking care of daily busywork across your email, calendar, and tasks before you even ask. So you can close your laptop earlier.</p><p>https://www.heynumen.co</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
