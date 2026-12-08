@@ -5,143 +5,143 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:06:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:33:45 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Featurebase: ‏All your customer-facing tools in one place</title>
-      <link>https://www.featurebase.app</link>
-      <guid isPermaLink="false">ph-1341842</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>All your customer-facing tools in one place</description>
-      <content:encoded><![CDATA[<p>‏<b>All your customer-facing tools in one place</b></p><p><img src="https://ph-files.imgix.net/24d110ef-3a61-4027-8e14-a75a1d418bd8.png?auto=format&amp;fit=max&amp;w=800" alt="Featurebase"/></p><p>‏Your support, docs, and feedback, finally in one app. Built for modern software teams.</p><p>‏Featurebase replaces Intercom, Mintlify, Customer.io, and Canny with one platform and one bill.</p><p>‏Fibi AI Agent resolves up to 80% of support across 8+ channels, including chat, email, Slack, WhatsApp, and more. Your inbox, help center, API docs, feedback, product tours, and drip campaigns all run on the same customer data.</p><p>‏Trusted by 1,700+ companies, including Polymarket, n8n, and Raycast. Free to start 💫</p><p>https://www.featurebase.app</p>]]></content:encoded>
+      <title>Evals by Agnost AI: ‏Self-maintaining evals for your AI agents</title>
+      <link>https://agnost.ai/evals</link>
+      <guid isPermaLink="false">ph-1347360</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Self-maintaining evals for your AI agents</description>
+      <content:encoded><![CDATA[<p>‏<b>Self-maintaining evals for your AI agents</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/28b9d1f0-7e41-46c6-ae51-28165dd3e8c8/ce43d26d448591dc457d7f6e3e7c2c9425cd97c0746bf1d0fb7b2a09d34193fa.png?auto=format&amp;fit=max&amp;w=800" alt="Evals by Agnost AI"/></p><p>‏Fully managed evals, built straight from your production traces. Agnost turns real conversations into golden datasets, writes LLM judges and Python checks from where your agent actually failed, calibrates them with human review, and simulates tools and world state to test your real agent. Compare prompts, models and harnesses from MCP, CLI, SDK or CI. Judges, sandboxes and infra all included, and as your traffic changes, your evals update themselves.</p><p>https://agnost.ai/evals</p>]]></content:encoded>
     </item>
     <item>
-      <title>Human Context MCP: ‏Insights &amp; icebreakers for every contact from Socialprofiler</title>
-      <link>https://mcp.socialprofiler.com</link>
-      <guid isPermaLink="false">ph-1336386</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Insights &amp; icebreakers for every contact from Socialprofiler</description>
-      <content:encoded><![CDATA[<p>‏<b>Insights &amp; icebreakers for every contact from Socialprofiler</b></p><p><img src="https://ph-files.imgix.net/f90a7d28-9ba3-4ef8-871c-c80f04d6bb07.png?auto=format&amp;fit=max&amp;w=800" alt="Human Context MCP"/></p><p>‏Your CRM know names and titles. Socialprofiler helps AI agents understand the people behind them. Enrich contacts with executive summaries, icebreakers, topics to avoid, common ground and potential red flags.</p><p>‏Personalize outreach using social context from Instagram, Facebook, TikTok and X inside ChatGPT, Claude and any MCP-compatible agents and CRM workflows. Find people by name, job, username or U.S. phone; discover hidden truths in our interactive deep dives.</p><p>https://mcp.socialprofiler.com</p>]]></content:encoded>
+      <title>Concourse: ‏Build proactive finance AI agents on your data</title>
+      <link>https://www.concourse.ai/?ref=producthunt&amp;utm_source=producthunt</link>
+      <guid isPermaLink="false">ph-1343924</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Build proactive finance AI agents on your data</description>
+      <content:encoded><![CDATA[<p>‏<b>Build proactive finance AI agents on your data</b></p><p><img src="https://ph-files.imgix.net/56ca472e-37d4-4f1c-9068-19e92e59f570.png?auto=format&amp;fit=max&amp;w=800" alt="Concourse"/></p><p>‏Build finance agents that improve and replace the software you used to buy. Concourse agents monitor your finance data, flag what needs attention, and do the work, from bank recs to collections, writing back within your approvals. Every number traces to its source.</p><p>https://www.concourse.ai/?ref=producthunt&amp;utm_source=producthunt</p>]]></content:encoded>
     </item>
     <item>
-      <title>Gemini 4 Live &amp; Live Translate: ‏Faster live voice AI and speech translation in 70+ languages</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
-      <guid isPermaLink="false">ph-1340596</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Faster live voice AI and speech translation in 70+ languages</description>
-      <content:encoded><![CDATA[<p>‏<b>Faster live voice AI and speech translation in 70+ languages</b></p><p><img src="https://ph-files.imgix.net/cbbd23c6-d5c9-4b6e-98f3-658bb65f4598.png?auto=format&amp;fit=max&amp;w=800" alt="Gemini 4 Live &amp; Live Translate"/></p><p>‏Gemini 4 Live is Google's real-time voice model for conversations and tasks. Per Google, it responds in 0.39 seconds and scores 79.6% on Tau Voice v2, up from 65.1%. Gemini 4 Live Translate starts translating in under two seconds. Both cover 70+ languages and 2,000+ voices, and reach the Gemini app, Google Translate, Search Live, and, in preview, the Gemini Live API and AI Studio.</p><p>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</p>]]></content:encoded>
+      <title>MagicOS by Magic Patterns: ‏Claude Design alternative</title>
+      <link>https://magicpatterns.com/magicos</link>
+      <guid isPermaLink="false">ph-1348678</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Claude Design alternative</description>
+      <content:encoded><![CDATA[<p>‏<b>Claude Design alternative</b></p><p><img src="https://ph-files.imgix.net/d9003319-4dde-4b4d-a10d-b033278e270b.png?auto=format&amp;fit=max&amp;w=800" alt="MagicOS by Magic Patterns"/></p><p>‏Build the right thing for your customers. Connect your agents and codebase. Plan, explore, and prototype with your team.</p><p>https://magicpatterns.com/magicos</p>]]></content:encoded>
     </item>
     <item>
-      <title>OpenPencil: ‏Open-source, self-hostable Figma-compatible design workspace</title>
-      <link>https://openpencil.dev</link>
-      <guid isPermaLink="false">ph-1335159</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-source, self-hostable Figma-compatible design workspace</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-source, self-hostable Figma-compatible design workspace</b></p><p><img src="https://ph-files.imgix.net/ad40c452-af85-4d51-bf50-9a7ae55e8dbd.svg?auto=format&amp;fit=max&amp;w=800" alt="OpenPencil"/></p><p>‏Opens and saves .fig files, and copies and pastes with Figma both ways. Animate frames on a Motion timeline and export interactive React or Vue components with CSS or Tailwind. Write specs in Markdown with live components and tokens. Turn any web page into editable layers. Run Claude Code and Codex on the canvas with their own cursors, or any agent over MCP. Edit together peer to peer with voice, no account needed. Desktop for macOS, Windows, and Linux.</p><p>https://openpencil.dev</p>]]></content:encoded>
+      <title>Buffy by Freebuff: ‏Your 100% free, unlimited personal AI assistant</title>
+      <link>https://freebuff.com/buffy</link>
+      <guid isPermaLink="false">ph-1344231</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your 100% free, unlimited personal AI assistant</description>
+      <content:encoded><![CDATA[<p>‏<b>Your 100% free, unlimited personal AI assistant</b></p><p><img src="https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format&amp;fit=max&amp;w=800" alt="Buffy by Freebuff"/></p><p>‏Buffy is the most powerful, but completely free, personal AI assistant. Buffy can connect to all your tools, shop on your behalf, schedule tasks, and proactively help you get more work done.</p><p>‏Buffy is also built directly into Freebuff, allowing it to delegate and manage your complex coding tasks, chats, and more.</p><p>‏Buffy is available on iOS/Android, web, and desktop.</p><p>‏Check out Buffy at freebuff.com</p><p>https://freebuff.com/buffy</p>]]></content:encoded>
     </item>
     <item>
-      <title>axel.md: ‏Agent orchestration in the terminal, designed for Rex</title>
-      <link>https://axel.md</link>
-      <guid isPermaLink="false">ph-1303551</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Agent orchestration in the terminal, designed for Rex</description>
-      <content:encoded><![CDATA[<p>‏<b>Agent orchestration in the terminal, designed for Rex</b></p><p><img src="https://ph-files.imgix.net/40ecc540-fab2-49a2-8032-a8f2dc53de49.png?auto=format&amp;fit=max&amp;w=800" alt="axel.md"/></p><p>‏Threads and named agents, back in the terminal. Axel orchestrates Claude Code, Codex and OpenCode agents on Rex: durable sessions, status the terminal understands, and your other machines over Tailscale.</p><p>https://axel.md</p>]]></content:encoded>
+      <title>OfinTech Desk 2.0: ‏Accounting workspace for computing based on your books</title>
+      <link>https://ofintech.ai</link>
+      <guid isPermaLink="false">ph-1342458</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0800</pubDate>
+      <description>Accounting workspace for computing based on your books</description>
+      <content:encoded><![CDATA[<p>‏<b>Accounting workspace for computing based on your books</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/78b64ad2-21a5-4c24-8e34-4c69da56f568/bf98ec62009358c6e5d4a349085c26e94e308b339bc974ff9470905436b4eb80.png?auto=format&amp;fit=max&amp;w=800" alt="OfinTech Desk 2.0"/></p><p>‏OfinTech Desk is an open source AI workspace for accounting and finance teams. Unlike AI copilots that write the numbers themselves, Desk lets code compute every figure from your books and links it to the ledger entries behind it. Click any number to see the calculation and the entries. New in 2.0: CFAI, our finance model, and Ofin, which learns from your accountant's decisions. Try the demo company in a minute or self-host it for free.</p><p>https://ofintech.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Motn 2.0: ‏Make video ads in Claude &amp; ChatGPT, edit them on a canvas</title>
-      <link>https://motn.ai</link>
-      <guid isPermaLink="false">ph-1345497</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Make video ads in Claude &amp; ChatGPT, edit them on a canvas</description>
-      <content:encoded><![CDATA[<p>‏<b>Make video ads in Claude &amp; ChatGPT, edit them on a canvas</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/41815a34-72c7-4878-ad05-32d3f9466c63/5b7771604fc0da75dba18143329d7d0210adec6fb2a84cec235ccb7dc667c0e8.gif?auto=format&amp;fit=max&amp;w=800" alt="Motn 2.0"/></p><p>‏Motn is an AI motion designer for teams that ship video ads daily. One prompt in Claude or ChatGPT with the new Motn MCP, or to Mo, the in-app agent, and you get a canvas with finished ads: images, clips, code-driven motion graphics, music, voice, transitions. Everything lands as nodes you or your agent can edit, so change any text or UI, localize, or update a piece of the video without regenerating. Save what won as a workflow, adapt it to any size in one click. Pay only for what you generate.</p><p>https://motn.ai</p>]]></content:encoded>
+      <title>Trigger.dev: Agent observability: ‏See why your AI agent runs fail, then fix and replay them</title>
+      <link>https://trigger.dev/product/observability-and-monitoring</link>
+      <guid isPermaLink="false">ph-1348626</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>See why your AI agent runs fail, then fix and replay them</description>
+      <content:encoded><![CDATA[<p>‏<b>See why your AI agent runs fail, then fix and replay them</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/a8dd5505-30d8-43af-9581-313d9402a111/55bfa95c9dfa608cb27cb85bd11bbaa135a387f63a864dd5f4824958427787bf.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Trigger.dev: Agent observability"/></p><p>‏When an AI agent run goes wrong, see which step failed, what the model saw and what it cost. Trigger.dev puts every LLM call, tool call, retry and human approval in one trace. Ask Trigger tells you why a run failed, then you fix the bug and replay every run it broke. Build custom evals, and let your coding agent debug production runs over MCP.</p><p>https://trigger.dev/product/observability-and-monitoring</p>]]></content:encoded>
     </item>
     <item>
-      <title>SubQ Savant: ‏A 4M-token reasoning model for long documents and code</title>
-      <link>https://subq.ai/introducing-subq-savant</link>
-      <guid isPermaLink="false">ph-1340510</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A 4M-token reasoning model for long documents and code</description>
-      <content:encoded><![CDATA[<p>‏<b>A 4M-token reasoning model for long documents and code</b></p><p><img src="https://ph-files.imgix.net/74e8cf39-0f18-4406-ba39-54bc7b752944.jpeg?auto=format&amp;fit=max&amp;w=800" alt="SubQ Savant"/></p><p>‏SubQ Savant is a reasoning model from Subquadratic with a 4 million-token context window, built to work across large codebases, financial documents and many sources at once. Per Subquadratic, it scores 92.6 on RULER at 4M tokens and 84.5 on AA-LCR, and generates 386 output tokens per second. It runs through an OpenAI-compatible, pay-as-you-go API at $0.10 per million input tokens and $0.50 per million output tokens.</p><p>https://subq.ai/introducing-subq-savant</p>]]></content:encoded>
+      <title>Mo for Pull Requests : ‏Catch bugs before you merge with automated PR testing</title>
+      <link>https://momentic.ai/mo</link>
+      <guid isPermaLink="false">ph-1348283</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Catch bugs before you merge with automated PR testing</description>
+      <content:encoded><![CDATA[<p>‏<b>Catch bugs before you merge with automated PR testing</b></p><p><img src="https://ph-files.imgix.net/133b635b-14a2-4d35-acca-4f6a07ca7552.png?auto=format&amp;fit=max&amp;w=800" alt="Mo for Pull Requests "/></p><p>‏Catch bugs before you merge. Mo, Momentic's AI QA engineer, automatically tests your web and mobile apps on pull requests. It reads the diff and checks the critical user flows the change could affect in a browser, iOS simulator, or Android emulator. Mo then posts its findings on the PR with repro steps, video recordings, and instructions for coding agents to triage.</p><p>https://momentic.ai/mo</p>]]></content:encoded>
     </item>
     <item>
-      <title>Index for Mac: ‏A Finder that finds things for you</title>
-      <link>https://index.bzgapps.com</link>
-      <guid isPermaLink="false">ph-1346193</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A Finder that finds things for you</description>
-      <content:encoded><![CDATA[<p>‏<b>A Finder that finds things for you</b></p><p><img src="https://ph-files.imgix.net/fb1e7051-9288-4e50-8a2a-568542687f19.png?auto=format&amp;fit=max&amp;w=800" alt="Index for Mac"/></p><p>‏Index is a Finder for your Mac that finds things for you. Describe a file and it's there, even if it's named IMG\_4802. Ask "What's my VIN?" and the answer comes straight from your own files. The magical part: Index makes its own folders, called Spaces, that organize themselves around your work and act like any other folder on your Mac. Use the AI you already have (a ChatGPT plan, or an OpenAI or Claude key), or none at all.</p><p>https://index.bzgapps.com</p>]]></content:encoded>
+      <title>Makelead: ‏The AI sales rep that books meetings for you</title>
+      <link>https://makelead.io/en</link>
+      <guid isPermaLink="false">ph-1346538</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>The AI sales rep that books meetings for you</description>
+      <content:encoded><![CDATA[<p>‏<b>The AI sales rep that books meetings for you</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/818be091-1c0c-43a0-9fd5-76ca55518bc2/4390a4469830288c78b72d396c5ad69056e35ee79f3c6ef0ca7d774a155e3cbf.png?auto=format&amp;fit=max&amp;w=800" alt="Makelead"/></p><p>‏Makelead is an AI SDR for B2B founders, freelancers and agencies. Describe your ideal client in plain words. AI agents find matching prospects on LinkedIn every day, write every invitation and message in your voice, and follow up across channels until they reply. When someone answers, the AI setter carries the conversation as you, uncovers the need and steers it to a booked meeting. You just show up to the call.</p><p>https://makelead.io/en</p>]]></content:encoded>
     </item>
     <item>
-      <title>Postproxy Ads: ‏Boost posts and run ad campaigns via API or your agent</title>
-      <link>https://postproxy.dev/product/ads</link>
-      <guid isPermaLink="false">ph-1340495</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Boost posts and run ad campaigns via API or your agent</description>
-      <content:encoded><![CDATA[<p>‏<b>Boost posts and run ad campaigns via API or your agent</b></p><p><img src="https://ph-files.imgix.net/a8244f12-37e3-4e09-80b4-50c2ba47320d.png?auto=format&amp;fit=max&amp;w=800" alt="Postproxy Ads"/></p><p>‏Postproxy Ads lets you create and manage paid campaigns on Meta, Google Ads, Pinterest, TikTok, X and ChatGPT through one API, or from your AI agent over MCP. Boost a published post in one call, or build campaigns, ad sets and ads with your own targeting, keywords and creative. Pull spend, CTR, CPC, ROAS and conversions under the same names on every network. Connect your ad accounts and keep the API key and MCP server you already use for posts, comments and DMs.</p><p>https://postproxy.dev/product/ads</p>]]></content:encoded>
+      <title>Artie Catalog: ‏Data lineage, mapped in minutes</title>
+      <link>https://www.artie.com/catalog</link>
+      <guid isPermaLink="false">ph-1322435</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 -0800</pubDate>
+      <description>Data lineage, mapped in minutes</description>
+      <content:encoded><![CDATA[<p>‏<b>Data lineage, mapped in minutes</b></p><p><img src="https://ph-files.imgix.net/74489726-3b0b-44f6-b785-852597f78910.png?auto=format&amp;fit=max&amp;w=800" alt="Artie Catalog"/></p><p>‏See where every table comes from, what depends on it, and where PII is stored. Artie Catalog is a free data catalog for your team and your agents.</p><p>https://www.artie.com/catalog</p>]]></content:encoded>
     </item>
     <item>
-      <title>Morrow - Company Brain / Company OS: ‏One brain for your company's people and AI agents</title>
-      <link>https://www.morrowos.com</link>
-      <guid isPermaLink="false">ph-1345959</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>One brain for your company's people and AI agents</description>
-      <content:encoded><![CDATA[<p>‏<b>One brain for your company's people and AI agents</b></p><p><img src="https://ph-files.imgix.net/a32da223-c034-4907-8b6f-a63489861f61.png?auto=format&amp;fit=max&amp;w=800" alt="Morrow - Company Brain / Company OS"/></p><p>‏Morrow is the brain and muscles of your company. The Brain layer connects your tools, people and files into one company memory. The Action layer runs agents inside 1000+ tools, and nothing is sent without approval. Put people and agents on one org chart, set permissions down to file level, and track performance for both. Self-host or run fully local. Built for teams of 10-250 that want double the output without doubling headcount.</p><p>https://www.morrowos.com</p>]]></content:encoded>
+      <title>Fish Audio Transcribe Stream 2: ‏Speech-to-text for voice agents, with early turn detection</title>
+      <link>https://fish.audio/blog/fish-audio-transcribe-2/</link>
+      <guid isPermaLink="false">ph-1340602</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Speech-to-text for voice agents, with early turn detection</description>
+      <content:encoded><![CDATA[<p>‏<b>Speech-to-text for voice agents, with early turn detection</b></p><p><img src="https://ph-files.imgix.net/de61d5ee-7fae-4c8e-912f-4455aa708f5c.png?auto=format&amp;fit=max&amp;w=800" alt="Fish Audio Transcribe Stream 2"/></p><p>‏Fish Audio Transcribe 2 is two speech-to-text models for voice agents. Transcribe Stream 2 handles live calls with an early end-of-turn signal, median 293 ms per Fish Audio. Transcribe 2 Pro handles recordings up to 60 minutes across 39 benchmarked languages. Per Fish Audio, Stream 2 gets 89.0% of spelled emails exactly right vs 79.0% for AssemblyAI. API only, pay as you go from $0.12 per session hour.</p><p>https://fish.audio/blog/fish-audio-transcribe-2/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Refgrow 3.0: ‏Turn your users into affiliates, inside your app</title>
-      <link>https://refgrow.com</link>
-      <guid isPermaLink="false">ph-1336939</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Turn your users into affiliates, inside your app</description>
-      <content:encoded><![CDATA[<p>‏<b>Turn your users into affiliates, inside your app</b></p><p><img src="https://ph-files.imgix.net/9cda1ee8-06d0-438f-a39e-952317666007.png?auto=format&amp;fit=max&amp;w=800" alt="Refgrow 3.0"/></p><p>‏Refgrow puts a referral program inside your product, so every signed-in user gets their own link and earnings without leaving your app. Connect it to Claude and your agent installs the widget, sets the commission and invites your customers.</p><p>https://refgrow.com</p>]]></content:encoded>
+      <title>Weave Code Max: ‏High-quality coding agent work for $10 / month</title>
+      <link>https://router.weaveos.com/start?plan=max&amp;utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=weave-code-max-ph</link>
+      <guid isPermaLink="false">ph-1348309</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>High-quality coding agent work for $10 / month</description>
+      <content:encoded><![CDATA[<p>‏<b>High-quality coding agent work for $10 / month</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/9de690dd-f53f-4e77-ba5e-90cbc99516c2/a55b0e194f3e9f26c91fbebd6f9f59aa4018739c7e263d358d24730e38f5fa53.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Weave Code Max"/></p><p>‏Frontier models keep getting more expensive. Most coding work no longer needs them. Weave Code Max is a $10/month plan that runs your coding agent on open-source models, with Weave Router picking the best one for each prompt. It works in Claude Code, Codex, Cursor, GitHub Copilot CLI, OpenCode and Pi. Your first month is free with $50 in usage. Set up with one command: npx [@weave](https://www.producthunt.com/@weave)-os/router</p><p>https://router.weaveos.com/start?plan=max&amp;utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=weave-code-max-ph</p>]]></content:encoded>
     </item>
     <item>
-      <title>Cruise: ‏Open-source software factory: from ticket to reviewed PR</title>
-      <link>https://trycruise.ai</link>
-      <guid isPermaLink="false">ph-1339401</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-source software factory: from ticket to reviewed PR</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-source software factory: from ticket to reviewed PR</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/f1b49031-9738-439c-9167-6d76964c7362/f25760f7643e1d8a8fdec2226965809cc5984abef8d4f1974371585da4b00bee.png?auto=format&amp;fit=max&amp;w=800" alt="Cruise"/></p><p>‏Cruise is an open-source, self-hosted software factory. It takes a task from the ticket to a reviewed pull request in five phases: Research, Design, Plan, Implement and Review. Each phase is a Claude Code, Codex or Gemini CLI session that leaves a document you can read. Approve every phase yourself or let Autopilot run them; a person still approves the pull request. Built by Synder's engineering team, who use it every day.</p><p>https://trycruise.ai</p>]]></content:encoded>
+      <title>Cohere Transcribe 2: ‏Top open-weight ASR with word timestamps and a 450M Nano</title>
+      <link>https://cohere.com/blog/transcribe-2</link>
+      <guid isPermaLink="false">ph-1347906</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Top open-weight ASR with word timestamps and a 450M Nano</description>
+      <content:encoded><![CDATA[<p>‏<b>Top open-weight ASR with word timestamps and a 450M Nano</b></p><p><img src="https://ph-files.imgix.net/0edf9bfc-169b-44fb-89ee-edbf53de5f7c.png?auto=format&amp;fit=max&amp;w=800" alt="Cohere Transcribe 2"/></p><p>‏Cohere Transcribe 2 has the lowest English word error rate of any open-weight model. It now comes with a 450M Nano model and word-level timestamps.</p><p>https://cohere.com/blog/transcribe-2</p>]]></content:encoded>
     </item>
     <item>
-      <title>JetBrains Air in IDEs: ‏Use your agents. Keep your IDE.</title>
-      <link>https://www.jetbrains.com/air/ides/?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=jetbrains-air-in-ides</link>
-      <guid isPermaLink="false">ph-1331833</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 -0800</pubDate>
-      <description>Use your agents. Keep your IDE.</description>
-      <content:encoded><![CDATA[<p>‏<b>Use your agents. Keep your IDE.</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/91185653-b76b-4c50-bf3e-c2ff0845f850/6c2ad6dfddeb3c6e0cff6f3615a56da7e01508248cb5175496e1a4c51e4f545a.webp?auto=format&amp;fit=max&amp;w=800" alt="JetBrains Air in IDEs"/></p><p>‏Air in IDEs is JetBrains workspace for working with AI Agents in the IDE. Bring your coding agents and subscriptions you already use into the IDE, and own what ships.</p><p>https://www.jetbrains.com/air/ides/?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=jetbrains-air-in-ides</p>]]></content:encoded>
+      <title>Callhome by Casco: ‏Test webhooks without leaving your coding agent</title>
+      <link>https://callhome.dev</link>
+      <guid isPermaLink="false">ph-1348603</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Test webhooks without leaving your coding agent</description>
+      <content:encoded><![CDATA[<p>‏<b>Test webhooks without leaving your coding agent</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/d0503882-b8ce-4fdb-9337-9acd31e3e764/a445df7dab00e0752ce8d24d4673a4c764ca353730362f8d11b5cfafb04b6684.png?auto=format&amp;fit=max&amp;w=800" alt="Callhome by Casco"/></p><p>‏Test webhooks and capture callbacks without leaving your coding agent. Callhome gives Claude Code, Cursor and Codex public HTTP, HTTPS and DNS endpoints to receive callbacks, inspect headers and payloads, and configure mock HTTP responses or DNS answers. Wait for matching callbacks instead of polling or checking a browser. Open source. Free hosted service with no signup or API key, or self-host with Apache-2.0.</p><p>https://callhome.dev</p>]]></content:encoded>
     </item>
     <item>
-      <title>Alesia: ‏On-device AI Firewall for Agents, Data &amp; Shadow AI</title>
-      <link>https://getalesia.com</link>
-      <guid isPermaLink="false">ph-1341048</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>On-device AI Firewall for Agents, Data &amp; Shadow AI</description>
-      <content:encoded><![CDATA[<p>‏<b>On-device AI Firewall for Agents, Data &amp; Shadow AI</b></p><p><img src="https://ph-files.imgix.net/c8500106-1b19-427a-8fab-807856e4dedd.png?auto=format&amp;fit=max&amp;w=800" alt="Alesia"/></p><p>‏Block dangerous coding agent commands, mask secrets before they leave your device and restore them automatically in AI replies, and spot shadow AI across your stack. Alesia runs locally across your browser, native apps, IDE, and CLI for 100+ AI providers, with policies and metadata-only visibility in your dashboard and zero prompts sent to our servers. Free forever up to 10 users.</p><p>https://getalesia.com</p>]]></content:encoded>
+      <title>Postatron: ‏Let your AI agent run your social media on 8 platforms</title>
+      <link>https://postatron.com</link>
+      <guid isPermaLink="false">ph-1347937</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Let your AI agent run your social media on 8 platforms</description>
+      <content:encoded><![CDATA[<p>‏<b>Let your AI agent run your social media on 8 platforms</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/50847599-1c2c-4c25-b187-0f2cf727b2e3/f871f69c831bc12984cdfc395d1a6d10c33611ef6bac6df396dc5d0a77e8469b.png?auto=format&amp;fit=max&amp;w=800" alt="Postatron"/></p><p>‏Postatron lets your AI agent run your social media. Connect Claude, ChatGPT, Cursor, Claude Code or Codex with one MCP URL and just ask: post to X, Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads and Bluesky, fill your queues for the week, find out what worked, answer comments and DMs, or turn comments into DMs. The dashboard does it all too, with a REST API, CLI and webhooks for developers. 7-day free trial.</p><p>https://postatron.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Miga: ‏Turn TikTok and Instagram recipes into real recipes</title>
-      <link>https://getmiga.app/en/</link>
-      <guid isPermaLink="false">ph-1346700</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Turn TikTok and Instagram recipes into real recipes</description>
-      <content:encoded><![CDATA[<p>‏<b>Turn TikTok and Instagram recipes into real recipes</b></p><p><img src="https://ph-files.imgix.net/b4401100-a893-4c7a-abed-1926620b4190.png?auto=format&amp;fit=max&amp;w=800" alt="Miga"/></p><p>‏Share a TikTok, Reel or YouTube video and Miga's AI writes the recipe: ingredients, amounts and steps, even when nothing is written down. Plan your week, build the grocery list and cook step by step. iPhone, free trial.</p><p>https://getmiga.app/en/</p>]]></content:encoded>
+      <title>Exaflop by Luminal: ‏Launch a swarm of coding agents that check their work.</title>
+      <link>https://exaflop.luminal.cloud/</link>
+      <guid isPermaLink="false">ph-1349157</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Launch a swarm of coding agents that check their work.</description>
+      <content:encoded><![CDATA[<p>‏<b>Launch a swarm of coding agents that check their work.</b></p><p><img src="https://ph-files.imgix.net/08e149bd-23f1-477f-8ad6-7a388516829f.svg?auto=format&amp;fit=max&amp;w=800" alt="Exaflop by Luminal"/></p><p>‏Give Exaflop your hardest problem and define what success looks like. Exaflop launches dozens of coding agents in parallel on Luminal Cloud to tackle the problem. The agents test their solutions against the outcome you set.</p><p>https://exaflop.luminal.cloud/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Opaline: ‏Local analytics for Claude Code, Codex and Antigravity</title>
-      <link>https://github.com/evrendom/opaline</link>
-      <guid isPermaLink="false">ph-1346519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Local analytics for Claude Code, Codex and Antigravity</description>
-      <content:encoded><![CDATA[<p>‏<b>Local analytics for Claude Code, Codex and Antigravity</b></p><p><img src="https://ph-files.imgix.net/15465b6c-c07b-4753-923e-8c72b94e44e2.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Opaline"/></p><p>‏Opaline is a free, open-source desktop app for macOS and Linux that gives you local analytics for Claude Code, Codex and Antigravity. It reads the sessions your agents already save locally and shows your weekly limit in the Dock, what sessions cost, where agents got stuck, how they use MCPs and skills, nested subagent runs and every file touched. Everything runs locally with its own server, Postgres and ClickHouse. No account, no telemetry.</p><p>https://github.com/evrendom/opaline</p>]]></content:encoded>
+      <title>Reflex Workflows: ‏Build AI workflows into the software that runs your business</title>
+      <link>https://reflex.dev/workflows/</link>
+      <guid isPermaLink="false">ph-1348857</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Build AI workflows into the software that runs your business</description>
+      <content:encoded><![CDATA[<p>‏<b>Build AI workflows into the software that runs your business</b></p><p><img src="https://ph-files.imgix.net/1351e4aa-50b4-4335-bf29-61b23fce740d.png?auto=format&amp;fit=max&amp;w=800" alt="Reflex Workflows"/></p><p>‏Reflex Workflows lets you build automations and agents for business processes your team uses every day. People and AI agents work side-by-side, within systems you already use. That makes it possible to automate the work that falls between systems, even when it follows rules unique to your business. Your team can serve more customers and take on more complex work without spending more of the day coordinating it.</p><p>https://reflex.dev/workflows/</p>]]></content:encoded>
     </item>
     <item>
-      <title>numen: ‏A proactive AI assistant without an app</title>
-      <link>https://www.heynumen.co</link>
-      <guid isPermaLink="false">ph-1343753</guid>
-      <pubDate>Mon, 07 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A proactive AI assistant without an app</description>
-      <content:encoded><![CDATA[<p>‏<b>A proactive AI assistant without an app</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/71603b62-fc39-4b76-8f1d-2c6f80e59009/3b06143563958d8f15766a9b44e13cd6e19d4d6f14b142d538ba48d675ddfaaf.jpeg?auto=format&amp;fit=max&amp;w=800" alt="numen"/></p><p>‏Built for anyone exhausted by tabs, inboxes, and prompt boxes. numen has no app. It sits quietly at the top of your Mac, taking care of daily busywork across your email, calendar, and tasks before you even ask. So you can close your laptop earlier.</p><p>https://www.heynumen.co</p>]]></content:encoded>
+      <title>Signal: ‏Turn one customer interview into a full case study campaign </title>
+      <link>https://signal.vouchfor.com/</link>
+      <guid isPermaLink="false">ph-1349009</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Turn one customer interview into a full case study campaign </description>
+      <content:encoded><![CDATA[<p>‏<b>Turn one customer interview into a full case study campaign </b></p><p><img src="https://ph-files.imgix.net/0f1859bb-a2d5-4230-924f-0c27d6364cc5.png?auto=format&amp;fit=max&amp;w=800" alt="Signal"/></p><p>‏Record one customer conversation. Signal writes the case study, cuts the video clips and drafts the social posts, all on brand and in your voice. You approve what ships. No agency, no editing backlog, no chasing quotes. 14-day free trial.</p><p>https://signal.vouchfor.com/</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
