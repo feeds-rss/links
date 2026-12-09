@@ -5,143 +5,143 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:40:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:42:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Buffy by Freebuff: ‏Your 100% free, unlimited personal AI assistant</title>
-      <link>https://freebuff.com/buffy</link>
-      <guid isPermaLink="false">ph-1344231</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Your 100% free, unlimited personal AI assistant</description>
-      <content:encoded><![CDATA[<p>‏<b>Your 100% free, unlimited personal AI assistant</b></p><p><img src="https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format&amp;fit=max&amp;w=800" alt="Buffy by Freebuff"/></p><p>‏Buffy is the most powerful, but completely free, personal AI assistant. Buffy can connect to all your tools, shop on your behalf, schedule tasks, and proactively help you get more work done.</p><p>‏Buffy is also built directly into Freebuff, allowing it to delegate and manage your complex coding tasks, chats, and more.</p><p>‏Buffy is available on iOS/Android, web, and desktop.</p><p>‏Check out Buffy at freebuff.com</p><p>https://freebuff.com/buffy</p>]]></content:encoded>
+      <title>Solid: ‏Autonomymaxxing کسب و کار شما.</title>
+      <link>https://solid.tech</link>
+      <guid isPermaLink="false">ph-1350899</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Autonomymaxxing your business.</description>
+      <content:encoded><![CDATA[<p>‏<b>Autonomymaxxing کسب و کار شما.</b></p><p><img src="https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format&amp;fit=max&amp;w=800" alt="Solid"/></p><p>‏با عوامل هوش مصنوعی، کسب و کار خود را autonomymaxx کنید. Solid اتوماسیون هوش مصنوعی برای مشاغل و تیم های کوچک است. مشاغلی را که مدام وقت شما را می‌مکند، برای کسری از حقوق یک کارمند انسانی، دستی جامد کنید. عوامل هوش مصنوعی مستقل آن در برنامه های شما با آژانس عالی کار می کنند. آنچه را که می شکند درست می کنند و بدون نظارت کار را تا جایی که می تواند پیش می برند. عوامل هوش مصنوعی خود را بدون کد بسازید. یا یک تماس رایگان رزرو کنید: تیم ما عوامل هوش مصنوعی سفارشی شما را می‌سازد، آنها را به صورت ایمن تنظیم می‌کند و برای حمایت از شما ادامه می‌دهد.</p><p>https://solid.tech</p>]]></content:encoded>
     </item>
     <item>
-      <title>Evals by Agnost AI: ‏Self-maintaining evals for your AI agents</title>
-      <link>https://agnost.ai/evals</link>
-      <guid isPermaLink="false">ph-1347360</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Self-maintaining evals for your AI agents</description>
-      <content:encoded><![CDATA[<p>‏<b>Self-maintaining evals for your AI agents</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/28b9d1f0-7e41-46c6-ae51-28165dd3e8c8/ce43d26d448591dc457d7f6e3e7c2c9425cd97c0746bf1d0fb7b2a09d34193fa.png?auto=format&amp;fit=max&amp;w=800" alt="Evals by Agnost AI"/></p><p>‏Fully managed evals, built straight from your production traces. Agnost turns real conversations into golden datasets, writes LLM judges and Python checks from where your agent actually failed, calibrates them with human review, and simulates tools and world state to test your real agent. Compare prompts, models and harnesses from MCP, CLI, SDK or CI. Judges, sandboxes and infra all included, and as your traffic changes, your evals update themselves.</p><p>https://agnost.ai/evals</p>]]></content:encoded>
+      <title>Switch AI: ‏عوامل هوش مصنوعی شما اکنون در Slack یا Teams هم تیمی هستند</title>
+      <link>https://switchagents.ai</link>
+      <guid isPermaLink="false">ph-1310522</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your AI agents are now teammates in Slack or Teams</description>
+      <content:encoded><![CDATA[<p>‏<b>عوامل هوش مصنوعی شما اکنون در Slack یا Teams هم تیمی هستند</b></p><p><img src="https://ph-files.imgix.net/5917cf89-3594-479c-9675-332816617cb4.png?auto=format&amp;fit=max&amp;w=800" alt="Switch AI"/></p><p>‏عوامل هوش مصنوعی خود را از Claude Code گرفته تا Codex و غیره را به Slack، Teams، Discord یا Telegram بیاورید. هم تیمی‌های شما با خود می‌آورند و همه با نمایندگان یکدیگر در کارهای واقعی مانند راه‌اندازی محصول، بررسی کد و تریاژ اشکال، با بیش از 30 الگوی اتاق آماده کار می‌کنند. رایگان در Switch Cloud بدون هیچ سروری برای اجرا شروع کنید، و Switch Buddy شما را در عرض چند دقیقه راه‌اندازی می‌کند. Switch Trust و Switch ROI هر عاملی را ایمن نگه می دارد و ارزش آن را نشان می دهد. اگر ترجیح می دهید خود میزبان باشید منبع باز.</p><p>https://switchagents.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Concourse: ‏Build proactive finance AI agents on your data</title>
-      <link>https://www.concourse.ai/?ref=producthunt&amp;utm_source=producthunt</link>
-      <guid isPermaLink="false">ph-1343924</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Build proactive finance AI agents on your data</description>
-      <content:encoded><![CDATA[<p>‏<b>Build proactive finance AI agents on your data</b></p><p><img src="https://ph-files.imgix.net/56ca472e-37d4-4f1c-9068-19e92e59f570.png?auto=format&amp;fit=max&amp;w=800" alt="Concourse"/></p><p>‏Build finance agents that improve and replace the software you used to buy. Concourse agents monitor your finance data, flag what needs attention, and do the work, from bank recs to collections, writing back within your approvals. Every number traces to its source.</p><p>https://www.concourse.ai/?ref=producthunt&amp;utm_source=producthunt</p>]]></content:encoded>
+      <title>Lenz: ‏جفت دوم چشم برای کار ChatGPT و کلود شما</title>
+      <link>https://lenz.io/ph</link>
+      <guid isPermaLink="false">ph-1343882</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 -0800</pubDate>
+      <description>The second pair of eyes for your ChatGPT &amp; Claude work</description>
+      <content:encoded><![CDATA[<p>‏<b>جفت دوم چشم برای کار ChatGPT و کلود شما</b></p><p><img src="https://ph-files.imgix.net/6f1eb86c-4a66-4f2d-9876-c5e6f354aa49.png?auto=format&amp;fit=max&amp;w=800" alt="Lenz"/></p><p>‏قبل از به اشتراک گذاشتن متنی که در چت هوش مصنوعی خود تهیه کرده اید، مطمئن شوید که حقایق و نقل قول ها درست هستند. Lenz دومین جفت چشم درون ChatGPT و Claude است: از آن بخواهید یک پیش‌نویس را دوباره بررسی کند و ارقام، تاریخ‌ها و نقل‌قول‌ها را در برابر منابع مستقل بررسی می‌کند، منابعی را که به آن استناد می‌کنید باز می‌کند تا تأیید کند که ادعای شما را می‌گویند، و با شواهد به شما اشاره می‌کند که چه چیزی نیاز به نگاه دوم دارد. مستقل از مدلی که پیش نویس شما را نوشته است. به عنوان یک برنامه رسمی ChatGPT و Claude موجود است.</p><p>https://lenz.io/ph</p>]]></content:encoded>
     </item>
     <item>
-      <title>MagicOS by Magic Patterns: ‏Claude Design alternative</title>
-      <link>https://magicpatterns.com/magicos</link>
-      <guid isPermaLink="false">ph-1348678</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Claude Design alternative</description>
-      <content:encoded><![CDATA[<p>‏<b>Claude Design alternative</b></p><p><img src="https://ph-files.imgix.net/d9003319-4dde-4b4d-a10d-b033278e270b.png?auto=format&amp;fit=max&amp;w=800" alt="MagicOS by Magic Patterns"/></p><p>‏Build the right thing for your customers. Connect your agents and codebase. Plan, explore, and prototype with your team.</p><p>https://magicpatterns.com/magicos</p>]]></content:encoded>
+      <title>Viktor Jobs: ‏تفویض نتایج، نه وظایف</title>
+      <link>https://ref.viktor.com/jobs-ph</link>
+      <guid isPermaLink="false">ph-1340782</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Delegate outcomes, not tasks</description>
+      <content:encoded><![CDATA[<p>‏<b>تفویض نتایج، نه وظایف</b></p><p><img src="https://ph-files.imgix.net/2baa35e4-ee22-4a0f-b67d-8fdb263abb8b.gif?auto=format&amp;fit=max&amp;w=800" alt="Viktor Jobs"/></p><p>‏دست ویکتور، کارمند هوش مصنوعی شما، شغلی است. او تمام کارها را تا زمانی که تمام شود انجام می دهد. یک شغل نتیجه ای است که شما یک بار تحویل می دهید: آنچه می خواهید، تا چه زمانی، و محدودیت هایی که او بدون درخواست نمی تواند از آن عبور کند. ویکتور برنامه‌ریزی می‌کند، کار را انجام می‌دهد و تیم شما را در Slack یا Microsoft Teams جذب می‌کند. او قبل از اینکه پول خرج کند یا در خارج از شرکت شما برای شما صحبت کند می پرسد. با حداکثر 100 دلار اعتبار، رایگان شروع کنید. 100 فضای کاری جدید از Product Hunt 200 دلار اعتبار اضافی برای بزرگترین مشاغل خود دریافت می کنند.</p><p>https://ref.viktor.com/jobs-ph</p>]]></content:encoded>
     </item>
     <item>
-      <title>OfinTech Desk 2.0: ‏Accounting workspace for computing based on your books</title>
-      <link>https://ofintech.ai</link>
-      <guid isPermaLink="false">ph-1342458</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 -0800</pubDate>
-      <description>Accounting workspace for computing based on your books</description>
-      <content:encoded><![CDATA[<p>‏<b>Accounting workspace for computing based on your books</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/78b64ad2-21a5-4c24-8e34-4c69da56f568/bf98ec62009358c6e5d4a349085c26e94e308b339bc974ff9470905436b4eb80.png?auto=format&amp;fit=max&amp;w=800" alt="OfinTech Desk 2.0"/></p><p>‏OfinTech Desk is an open source AI workspace for accounting and finance teams. Unlike AI copilots that write the numbers themselves, Desk lets code compute every figure from your books and links it to the ledger entries behind it. Click any number to see the calculation and the entries. New in 2.0: CFAI, our finance model, and Ofin, which learns from your accountant's decisions. Try the demo company in a minute or self-host it for free.</p><p>https://ofintech.ai</p>]]></content:encoded>
+      <title>Mistral Crashtral: ‏مدل فیزیک میسترال برای شبیه سازی تصادف از جلو</title>
+      <link>https://mistral.ai/news/mistral-crash-dynamics/</link>
+      <guid isPermaLink="false">ph-1342244</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Mistral's physics model for frontal crash simulation</description>
+      <content:encoded><![CDATA[<p>‏<b>مدل فیزیک میسترال برای شبیه سازی تصادف از جلو</b></p><p><img src="https://ph-files.imgix.net/d919d905-dfb4-40aa-b873-98c364387b9e.png?auto=format&amp;fit=max&amp;w=800" alt="Mistral Crashtral"/></p><p>‏Mistral Crash Dynamics یا Crashtral یک مدل پایه فیزیک در خانواده Mistral's Forged است که رفتار تصادف از جلو تمام خودرو را پیش‌بینی می‌کند: جابجایی گره، استرس و فشار پلاستیک در گام‌های 5 میلی‌ثانیه. با آموزش 40000 شبیه سازی FEA در هشت وسیله نقلیه، در چند ثانیه پاسخ می دهد که شبیه سازی کامل ساعت ها طول می کشد. در Mistral، برای تطبیق با یک کامیون نادیده به 44 شبیه سازی نیاز داشت، در مقابل 108. پیش نمایش اولیه. اوزان آزاد برای ژانویه 2027 برنامه ریزی شده است.</p><p>https://mistral.ai/news/mistral-crash-dynamics/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Trigger.dev: Agent observability: ‏See why your AI agent runs fail, then fix and replay them</title>
-      <link>https://trigger.dev/product/observability-and-monitoring</link>
-      <guid isPermaLink="false">ph-1348626</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>See why your AI agent runs fail, then fix and replay them</description>
-      <content:encoded><![CDATA[<p>‏<b>See why your AI agent runs fail, then fix and replay them</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/a8dd5505-30d8-43af-9581-313d9402a111/55bfa95c9dfa608cb27cb85bd11bbaa135a387f63a864dd5f4824958427787bf.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Trigger.dev: Agent observability"/></p><p>‏When an AI agent run goes wrong, see which step failed, what the model saw and what it cost. Trigger.dev puts every LLM call, tool call, retry and human approval in one trace. Ask Trigger tells you why a run failed, then you fix the bug and replay every run it broke. Build custom evals, and let your coding agent debug production runs over MCP.</p><p>https://trigger.dev/product/observability-and-monitoring</p>]]></content:encoded>
+      <title>Nano Banana 3: ‏مدل تصویر گوگل با خروجی 8K، شفافیت و لایه ها</title>
+      <link>https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3</link>
+      <guid isPermaLink="false">ph-1350573</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Google's image model with 8K output, transparency and layers</description>
+      <content:encoded><![CDATA[<p>‏<b>مدل تصویر گوگل با خروجی 8K، شفافیت و لایه ها</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/1ffe08fb-b718-4657-9e37-8afeca97be55/1e2e4dbffccf49d630877984b03050c6ce1a139a338d81aeb8e2c7e279fce8b4.png?auto=format&amp;fit=max&amp;w=800" alt="Nano Banana 3"/></p><p>‏Nano Banana 3 جدیدترین مدل تولید و ویرایش تصویر گوگل است و گوگل آن را بهترین و دقیق ترین مدل خود می نامد. شفافیت آلفای بومی را برای PNGهای شفاف واقعی، تجزیه لایه که یک تصویر مسطح را به 3 تا 6 لایه تقسیم می کند و تقسیم بندی اشیا که اشیا را روی پس زمینه شفاف می کشد، اضافه می کند. همچنین خروجی SVG لایه ای و قابل ویرایش، ویرایش مبتنی بر ماسک سخت و خروجی تا 8K را به ارمغان می آورد. آن را در برنامه Gemini یا Google AI Studio امتحان کنید، یا با آن در Gemini API بسازید.</p><p>https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3</p>]]></content:encoded>
     </item>
     <item>
-      <title>Mo for Pull Requests : ‏Catch bugs before you merge with automated PR testing</title>
-      <link>https://momentic.ai/mo</link>
-      <guid isPermaLink="false">ph-1348283</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Catch bugs before you merge with automated PR testing</description>
-      <content:encoded><![CDATA[<p>‏<b>Catch bugs before you merge with automated PR testing</b></p><p><img src="https://ph-files.imgix.net/133b635b-14a2-4d35-acca-4f6a07ca7552.png?auto=format&amp;fit=max&amp;w=800" alt="Mo for Pull Requests "/></p><p>‏Catch bugs before you merge. Mo, Momentic's AI QA engineer, automatically tests your web and mobile apps on pull requests. It reads the diff and checks the critical user flows the change could affect in a browser, iOS simulator, or Android emulator. Mo then posts its findings on the PR with repro steps, video recordings, and instructions for coding agents to triage.</p><p>https://momentic.ai/mo</p>]]></content:encoded>
+      <title>Mina 2.0: ‏هم تیمی فروش هوش مصنوعی که کل تماس را با نمایندگان شما انجام می دهد</title>
+      <link>https://getmina.ai</link>
+      <guid isPermaLink="false">ph-1343617</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>AI sales teammate that works the whole call with your reps</description>
+      <content:encoded><![CDATA[<p>‏<b>هم تیمی فروش هوش مصنوعی که کل تماس را با نمایندگان شما انجام می دهد</b></p><p><img src="https://ph-files.imgix.net/61f1d9ef-07cf-4f52-b05d-4dd5f4386a5b.png?auto=format&amp;fit=max&amp;w=800" alt="Mina 2.0"/></p><p>‏مینا تمام تماس های فروش را با نمایندگان شما انجام می دهد. قبل: آنها را در مورد آینده و تاریخ معامله خلاصه می کند. در طول: به مخالفت‌ها اشاره می‌کند، به سؤالات فنی پاسخ می‌دهد، عرشه‌ها را ارائه می‌کند و طرح‌های پیشنهادی را به صورت زنده روی صفحه می‌سازد. After: مراحل بعدی را رزرو می کند، CRM شما را به روز می کند و هر تماس را مربی می کند. جدید در 2.0: تخته سفید، مربی فروش، یک حافظه و یک برنامه دسکتاپ.</p><p>https://getmina.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Makelead: ‏The AI sales rep that books meetings for you</title>
-      <link>https://makelead.io/en</link>
-      <guid isPermaLink="false">ph-1346538</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>The AI sales rep that books meetings for you</description>
-      <content:encoded><![CDATA[<p>‏<b>The AI sales rep that books meetings for you</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/818be091-1c0c-43a0-9fd5-76ca55518bc2/4390a4469830288c78b72d396c5ad69056e35ee79f3c6ef0ca7d774a155e3cbf.png?auto=format&amp;fit=max&amp;w=800" alt="Makelead"/></p><p>‏Makelead is an AI SDR for B2B founders, freelancers and agencies. Describe your ideal client in plain words. AI agents find matching prospects on LinkedIn every day, write every invitation and message in your voice, and follow up across channels until they reply. When someone answers, the AI setter carries the conversation as you, uncovers the need and steers it to a booked meeting. You just show up to the call.</p><p>https://makelead.io/en</p>]]></content:encoded>
+      <title>Cora by Canva: ‏عامل هوش مصنوعی Canva که پروژه های کامل را می سازد، کاملاً قابل ویرایش</title>
+      <link>https://www.canva.com</link>
+      <guid isPermaLink="false">ph-1350952</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Canva's AI agent that builds whole projects, fully editable</description>
+      <content:encoded><![CDATA[<p>‏<b>عامل هوش مصنوعی Canva که پروژه های کامل را می سازد، کاملاً قابل ویرایش</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/664dfc69-eb21-43e2-ace7-ad153ace96ee/8b005ceb1c5c3028ae574fda9c959f71df4f66f90f030f0e925e8dde7265f348.png?auto=format&amp;fit=max&amp;w=800" alt="Cora by Canva"/></p><p>‏کورا دستیار خلاق هوش مصنوعی جدید Canva است. Canva AI را با یک عاملی که فرمت طراحی Canva را درک می‌کند جایگزین می‌کند، بنابراین یک درخواست می‌تواند به یک ارائه، وب‌سایت، پست‌های اجتماعی، ایمیل یا ویدیو تبدیل شود که همه آنها کاملاً قابل ویرایش و با نام تجاری هستند. از کیت برند شما و برنامه‌های متصل مانند Slack، Gmail و Salesforce استفاده می‌کند، به کار در پس‌زمینه ادامه می‌دهد و هر ایده‌ای را از قالب‌های سازنده شروع می‌کند. اکنون در Canva Free، Pro و Business عرضه می شود.</p><p>https://www.canva.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Artie Catalog: ‏Data lineage, mapped in minutes</title>
-      <link>https://www.artie.com/catalog</link>
-      <guid isPermaLink="false">ph-1322435</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 -0800</pubDate>
-      <description>Data lineage, mapped in minutes</description>
-      <content:encoded><![CDATA[<p>‏<b>Data lineage, mapped in minutes</b></p><p><img src="https://ph-files.imgix.net/74489726-3b0b-44f6-b785-852597f78910.png?auto=format&amp;fit=max&amp;w=800" alt="Artie Catalog"/></p><p>‏See where every table comes from, what depends on it, and where PII is stored. Artie Catalog is a free data catalog for your team and your agents.</p><p>https://www.artie.com/catalog</p>]]></content:encoded>
+      <title>Whalesync Workflows: ‏عامل هوش مصنوعی شما اتوماسیون می سازد. Whalesync آنها را اجرا می کند.</title>
+      <link>https://www.whalesync.com/workflows?utm_source=producthunt&amp;utm_medium=directory&amp;utm_campaign=workflows-launch&amp;utm_content=website</link>
+      <guid isPermaLink="false">ph-1337406</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 -0800</pubDate>
+      <description>Your AI agent builds automations. Whalesync runs them.</description>
+      <content:encoded><![CDATA[<p>‏<b>عامل هوش مصنوعی شما اتوماسیون می سازد. Whalesync آنها را اجرا می کند.</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/4eb47d48-4d24-418b-ab5f-f4c5bba58271/cd6be2e0b3b33968b3a9790284d02cf4e8dcb7795f966c627c2a41f6d82a5e1f.png?auto=format&amp;fit=max&amp;w=800" alt="Whalesync Workflows"/></p><p>‏عامل هوش مصنوعی خود را بیاورید و کار شلوغ را خودکار کنید. به کلود، ChatGPT یا هر عاملی که از طریق MCP متصل می‌شود، آنچه را که می‌خواهید خودکار کنید، بگویید، مثلاً «زمانی که نسخه نمایشی رزرو می‌شود، قرارداد HubSpot را ایجاد کنید و فروش را در Slack افزایش دهید». نماینده شما گردش کار را در Whalesync ایجاد می کند. ما آن را بر اساس یک برنامه زمان‌بندی، از طریق وب هوک یا بر اساس تقاضا اجرا می‌کنیم و هر مرحله از هر اجرا را به شما نشان می‌دهیم. با هر برنامه ای که کلید API دارد کار می کند. بدون سازنده برای کلیک کردن، بدون اسکریپت برای نگهداری از کودک. رایگان برای شروع.</p><p>https://www.whalesync.com/workflows?utm_source=producthunt&amp;utm_medium=directory&amp;utm_campaign=workflows-launch&amp;utm_content=website</p>]]></content:encoded>
     </item>
     <item>
-      <title>Fish Audio Transcribe Stream 2: ‏Speech-to-text for voice agents, with early turn detection</title>
-      <link>https://fish.audio/blog/fish-audio-transcribe-2/</link>
-      <guid isPermaLink="false">ph-1340602</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Speech-to-text for voice agents, with early turn detection</description>
-      <content:encoded><![CDATA[<p>‏<b>Speech-to-text for voice agents, with early turn detection</b></p><p><img src="https://ph-files.imgix.net/de61d5ee-7fae-4c8e-912f-4455aa708f5c.png?auto=format&amp;fit=max&amp;w=800" alt="Fish Audio Transcribe Stream 2"/></p><p>‏Fish Audio Transcribe 2 is two speech-to-text models for voice agents. Transcribe Stream 2 handles live calls with an early end-of-turn signal, median 293 ms per Fish Audio. Transcribe 2 Pro handles recordings up to 60 minutes across 39 benchmarked languages. Per Fish Audio, Stream 2 gets 89.0% of spelled emails exactly right vs 79.0% for AssemblyAI. API only, pay as you go from $0.12 per session hour.</p><p>https://fish.audio/blog/fish-audio-transcribe-2/</p>]]></content:encoded>
+      <title>Vevos: ‏به عوامل هوش مصنوعی خود یک کتاب بازی بدهید و ثابت کنید که آنها آن را دنبال کرده اند</title>
+      <link>https://vevos.ai</link>
+      <guid isPermaLink="false">ph-1341904</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 -0800</pubDate>
+      <description>Give your AI agents a playbook, and proof they followed it</description>
+      <content:encoded><![CDATA[<p>‏<b>به عوامل هوش مصنوعی خود یک کتاب بازی بدهید و ثابت کنید که آنها آن را دنبال کرده اند</b></p><p><img src="https://ph-files.imgix.net/42fdf7de-c884-4365-b86f-c3e1a39c2457.svg?auto=format&amp;fit=max&amp;w=800" alt="Vevos"/></p><p>‏Vevos لایه فرآیندی برای عوامل هوش مصنوعی است. یک فرآیند را توصیف کنید، یا یک سند یا ضبط را آپلود کنید، و Vevos کتاب بازی را می‌سازد: نقشه فرآیند، قوانین آن و مستندات. هر عاملی که دارای MCP باشد، قبل از اقدام، آن را از طریق Unison بررسی می‌کند، و هر چک در رکورد Unison قابل مشاهده استناد می‌شود. اتوماسیون عوامل و برنامه های کامل را از کتاب بازی شما می سازد، هر ساختنی را اسکن می کند و به شما امکان می دهد کد را دانلود کرده و پایگاه داده را صادر کنید.</p><p>https://vevos.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Weave Code Max: ‏High-quality coding agent work for $10 / month</title>
-      <link>https://router.weaveos.com/start?plan=max&amp;utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=weave-code-max-ph</link>
-      <guid isPermaLink="false">ph-1348309</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>High-quality coding agent work for $10 / month</description>
-      <content:encoded><![CDATA[<p>‏<b>High-quality coding agent work for $10 / month</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/9de690dd-f53f-4e77-ba5e-90cbc99516c2/a55b0e194f3e9f26c91fbebd6f9f59aa4018739c7e263d358d24730e38f5fa53.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Weave Code Max"/></p><p>‏Frontier models keep getting more expensive. Most coding work no longer needs them. Weave Code Max is a $10/month plan that runs your coding agent on open-source models, with Weave Router picking the best one for each prompt. It works in Claude Code, Codex, Cursor, GitHub Copilot CLI, OpenCode and Pi. Your first month is free with $50 in usage. Set up with one command: npx [@weave](https://www.producthunt.com/@weave)-os/router</p><p>https://router.weaveos.com/start?plan=max&amp;utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=weave-code-max-ph</p>]]></content:encoded>
+      <title>Career Visibility Report by Trove: ‏ببینید هوش مصنوعی در مورد شما به مردم چه می گوید</title>
+      <link>https://thetrove.io/reports</link>
+      <guid isPermaLink="false">ph-1350368</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>See what AI tells people about you for free</description>
+      <content:encoded><![CDATA[<p>‏<b>ببینید هوش مصنوعی در مورد شما به مردم چه می گوید</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/54cf1843-7993-4425-abd7-4fa6a17ddb48/f3302aa0f8fcf1d987f8ae5150aaa7200402a94306fbe28ec37486c8a552fb81.png?auto=format&amp;fit=max&amp;w=800" alt="Career Visibility Report by Trove"/></p><p>‏استخدام‌کنندگان، مشتریان و همتایان اکنون از دستیاران هوش مصنوعی در مورد شما می‌پرسند قبل از اینکه از دیگران بپرسند. این گزارش رایگان نشان می دهد که آنها چه می بینند.</p><p>‏ایمیل و لینکدین خود را به ما بدهید و ما از یک دستیار هوش مصنوعی ده سوال می‌پرسیم: شما که هستید، روی چه چیزی کار کرده‌اید، چه کسی در زمینه شما خوب است. شما یک امتیاز (پیدا شده برای N از 10)، منابعی که هوش مصنوعی خوانده است، و یک راه حل خاص برای هر پاسخی که از دست داده اید دریافت می کنید.</p><p>https://thetrove.io/reports</p>]]></content:encoded>
     </item>
     <item>
-      <title>Exaflop by Luminal: ‏Launch a swarm of coding agents that check their work.</title>
-      <link>https://exaflop.luminal.cloud/</link>
-      <guid isPermaLink="false">ph-1349157</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Launch a swarm of coding agents that check their work.</description>
-      <content:encoded><![CDATA[<p>‏<b>Launch a swarm of coding agents that check their work.</b></p><p><img src="https://ph-files.imgix.net/08e149bd-23f1-477f-8ad6-7a388516829f.svg?auto=format&amp;fit=max&amp;w=800" alt="Exaflop by Luminal"/></p><p>‏Give Exaflop your hardest problem and define what success looks like. Exaflop launches dozens of coding agents in parallel on Luminal Cloud to tackle the problem. The agents test their solutions against the outcome you set.</p><p>https://exaflop.luminal.cloud/</p>]]></content:encoded>
+      <title>Kindle Author Notes: ‏در حین خواندن داستان پشت داستان را کشف کنید</title>
+      <link>https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes</link>
+      <guid isPermaLink="false">ph-1348977</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Discover the story behind the story as you read</description>
+      <content:encoded><![CDATA[<p>‏<b>در حین خواندن داستان پشت داستان را کشف کنید</b></p><p><img src="https://ph-files.imgix.net/4ee11401-ee90-477b-8086-2f2a5e252a4a.webp?auto=format&amp;fit=max&amp;w=800" alt="Kindle Author Notes"/></p><p>‏Author Notes، یک ویژگی جدید Kindle که اکنون در نسخه بتا است، به خوانندگان آمریکایی اجازه می دهد تا تفسیر پشت صحنه نویسندگان مورد علاقه خود را مستقیماً در کتاب های Kindle کشف کنند.</p><p>https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes</p>]]></content:encoded>
     </item>
     <item>
-      <title>Callhome by Casco: ‏Test webhooks without leaving your coding agent</title>
-      <link>https://callhome.dev</link>
-      <guid isPermaLink="false">ph-1348603</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Test webhooks without leaving your coding agent</description>
-      <content:encoded><![CDATA[<p>‏<b>Test webhooks without leaving your coding agent</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/d0503882-b8ce-4fdb-9337-9acd31e3e764/a445df7dab00e0752ce8d24d4673a4c764ca353730362f8d11b5cfafb04b6684.png?auto=format&amp;fit=max&amp;w=800" alt="Callhome by Casco"/></p><p>‏Test webhooks and capture callbacks without leaving your coding agent. Callhome gives Claude Code, Cursor and Codex public HTTP, HTTPS and DNS endpoints to receive callbacks, inspect headers and payloads, and configure mock HTTP responses or DNS answers. Wait for matching callbacks instead of polling or checking a browser. Open source. Free hosted service with no signup or API key, or self-host with Apache-2.0.</p><p>https://callhome.dev</p>]]></content:encoded>
+      <title>Fencer Intel: ‏آسیب پذیری های مورد سوء استفاده را در وابستگی های خود به صورت رایگان پیدا کنید</title>
+      <link>https://intel.fencer.dev?utm_source=producthunt&amp;utm_medium=referral&amp;utm_campaign=intel_ph_launch_2026_12</link>
+      <guid isPermaLink="false">ph-1348879</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Find exploited vulnerabilities in your dependencies, free</description>
+      <content:encoded><![CDATA[<p>‏<b>آسیب پذیری های مورد سوء استفاده را در وابستگی های خود به صورت رایگان پیدا کنید</b></p><p><img src="https://ph-files.imgix.net/874f2b72-30a7-46fa-8bd9-0741e862ce13.png?auto=format&amp;fit=max&amp;w=800" alt="Fencer Intel"/></p><p>‏از تبدیل هر افشای CVE جدید به یک مته آتش نشانی خودداری کنید. ببینید کدام آسیب‌پذیری‌ها و بسته‌های مخرب پروژه شما را در لحظه سقوط تحت تأثیر قرار می‌دهند.</p><p>‏فنسر اینتل چندین منبع عمومی و توصیه‌ها را در یک ورودی در هر آسیب‌پذیری ادغام می‌کند که با CISA KEV، EPSS و بهره‌برداری‌های عمومی پرچم‌گذاری شده است. یک lockfile یا SBOM را در کل پروژه خود بررسی کنید، موارد منطبق جدید را در Slack، Teams یا RSS دریافت کنید و اجازه دهید عامل کدنویس شما بسته‌ها را قبل از نصب آن‌ها از طریق MCP بررسی کند. رایگان، بدون حساب یا کلید API.</p><p>https://intel.fencer.dev?utm_source=producthunt&amp;utm_medium=referral&amp;utm_campaign=intel_ph_launch_2026_12</p>]]></content:encoded>
     </item>
     <item>
-      <title>Cohere Transcribe 2: ‏Top open-weight ASR with word timestamps and a 450M Nano</title>
-      <link>https://cohere.com/blog/transcribe-2</link>
-      <guid isPermaLink="false">ph-1347906</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Top open-weight ASR with word timestamps and a 450M Nano</description>
-      <content:encoded><![CDATA[<p>‏<b>Top open-weight ASR with word timestamps and a 450M Nano</b></p><p><img src="https://ph-files.imgix.net/0edf9bfc-169b-44fb-89ee-edbf53de5f7c.png?auto=format&amp;fit=max&amp;w=800" alt="Cohere Transcribe 2"/></p><p>‏Cohere Transcribe 2 has the lowest English word error rate of any open-weight model. It now comes with a 450M Nano model and word-level timestamps.</p><p>https://cohere.com/blog/transcribe-2</p>]]></content:encoded>
+      <title>Amnify: ‏عوامل هوش مصنوعی که مشکلات امنیتی را پیدا کرده و از طریق PR رفع می کنند</title>
+      <link>https://amnify.ai</link>
+      <guid isPermaLink="false">ph-1345843</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>AI agents that find security issues and fix them via PRs</description>
+      <content:encoded><![CDATA[<p>‏<b>عوامل هوش مصنوعی که مشکلات امنیتی را پیدا کرده و از طریق PR رفع می کنند</b></p><p><img src="https://ph-files.imgix.net/241a1e9b-8db2-439a-8454-0cba3ee72e9a.png?auto=format&amp;fit=max&amp;w=800" alt="Amnify"/></p><p>‏Amnify مشکلات امنیتی را که واقعاً در نرم افزار شما مهم هستند پیدا می کند و آنها را به شما رفع می کند. تیمی از عوامل امنیتی هوش مصنوعی به طور مداوم کد منبع و منابع ابری شما را اسکن می‌کنند، برنامه شما و آنچه را که محافظت از آن مهم‌تر است را درک می‌کنند و PR را با اصلاحاتی برای ادغام شما باز می‌کنند. همچنین تست های نفوذ را بر روی برنامه در حال اجرا شما اجرا می کند، روشی که مهاجمان انجام می دهند. با GitHub، GitLab، Azure DevOps، AWS، Azure و GCP کار می کند. پوشش کامل MCP دارای گواهینامه ISO 27001، میزبانی شده در اتحادیه اروپا.</p><p>https://amnify.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Postatron: ‏Let your AI agent run your social media on 8 platforms</title>
-      <link>https://postatron.com</link>
-      <guid isPermaLink="false">ph-1347937</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Let your AI agent run your social media on 8 platforms</description>
-      <content:encoded><![CDATA[<p>‏<b>Let your AI agent run your social media on 8 platforms</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/50847599-1c2c-4c25-b187-0f2cf727b2e3/f871f69c831bc12984cdfc395d1a6d10c33611ef6bac6df396dc5d0a77e8469b.png?auto=format&amp;fit=max&amp;w=800" alt="Postatron"/></p><p>‏Postatron lets your AI agent run your social media. Connect Claude, ChatGPT, Cursor, Claude Code or Codex with one MCP URL and just ask: post to X, Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads and Bluesky, fill your queues for the week, find out what worked, answer comments and DMs, or turn comments into DMs. The dashboard does it all too, with a REST API, CLI and webhooks for developers. 7-day free trial.</p><p>https://postatron.com</p>]]></content:encoded>
+      <title>Context Link: ‏زمینه شرکت را در چندین ابزار همگام نگه دارید</title>
+      <link>https://context-link.ai</link>
+      <guid isPermaLink="false">ph-1342584</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Keep company context across multiple tools in sync</description>
+      <content:encoded><![CDATA[<p>‏<b>زمینه شرکت را در چندین ابزار همگام نگه دارید</b></p><p><img src="https://ph-files.imgix.net/ecba4483-ae22-4d02-b5c9-681797b4eeb7.png?auto=format&amp;fit=max&amp;w=800" alt="Context Link"/></p><p>‏Context Link اکنون یک مغز شرکت است، نه فقط یک پیوند شخصی. Google Drive، Notion، ایمیل، وب‌سایت‌ها، Basecamp، دوشنبه و فایل‌ها را یک بار وصل کنید. آنها را همگام نگه می دارد و ChatGPT، Claude، Gemini یا هر عامل MCP می توانند همه آن را در یک پرس و جو و با پاسخ های ذکر شده جستجو کنند. جدید: حافظه ها، حالت ها و اتصالات سفارشی.</p><p>https://context-link.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Signal: ‏Turn one customer interview into a full case study campaign </title>
-      <link>https://signal.vouchfor.com/</link>
-      <guid isPermaLink="false">ph-1349009</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Turn one customer interview into a full case study campaign </description>
-      <content:encoded><![CDATA[<p>‏<b>Turn one customer interview into a full case study campaign </b></p><p><img src="https://ph-files.imgix.net/0f1859bb-a2d5-4230-924f-0c27d6364cc5.png?auto=format&amp;fit=max&amp;w=800" alt="Signal"/></p><p>‏Record one customer conversation. Signal writes the case study, cuts the video clips and drafts the social posts, all on brand and in your voice. You approve what ships. No agency, no editing backlog, no chasing quotes. 14-day free trial.</p><p>https://signal.vouchfor.com/</p>]]></content:encoded>
+      <title>Sphere: ‏ردیابی سریع کالری، بر اساس داده های USDA</title>
+      <link>https://apps.apple.com/us/app/sphere-fast-calorie-tracker/id6759507165</link>
+      <guid isPermaLink="false">ph-1338935</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Fast calorie tracking, built on USDA data</description>
+      <content:encoded><![CDATA[<p>‏<b>ردیابی سریع کالری، بر اساس داده های USDA</b></p><p><img src="https://ph-files.imgix.net/e7443876-c006-464c-8f1a-a7841e77ffa8.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Sphere"/></p><p>‏یک وعده غذایی را در یک جمله ثبت کنید، یا بشقاب خود را بشکنید. Sphere آن را در برابر 12000 غذای سنجیده USDA و پایگاه داده غذایی که ما نظارت می کنیم، به جای حدس خام هوش مصنوعی بررسی می کند. هر بخشی را با یک ضربه ثابت کنید. ثبت صوتی رایگان است. ثبت عکس Premium است. همچنین می‌توانید با افزونه Sphere Calorie Tracker، غذا را از ChatGPT وارد کنید و آن وعده‌های غذایی در برنامه iOS نشان داده می‌شوند.</p><p>https://apps.apple.com/us/app/sphere-fast-calorie-tracker/id6759507165</p>]]></content:encoded>
     </item>
     <item>
-      <title>Reflex Workflows: ‏Build AI workflows into the software that runs your business</title>
-      <link>https://reflex.dev/workflows/</link>
-      <guid isPermaLink="false">ph-1348857</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Build AI workflows into the software that runs your business</description>
-      <content:encoded><![CDATA[<p>‏<b>Build AI workflows into the software that runs your business</b></p><p><img src="https://ph-files.imgix.net/1351e4aa-50b4-4335-bf29-61b23fce740d.png?auto=format&amp;fit=max&amp;w=800" alt="Reflex Workflows"/></p><p>‏Reflex Workflows lets you build automations and agents for business processes your team uses every day. People and AI agents work side-by-side, within systems you already use. That makes it possible to automate the work that falls between systems, even when it follows rules unique to your business. Your team can serve more customers and take on more complex work without spending more of the day coordinating it.</p><p>https://reflex.dev/workflows/</p>]]></content:encoded>
+      <title>Unison: ‏تلفن Android شما در Mac، از طریق Wi-Fi</title>
+      <link>https://venu005.github.io/unison/</link>
+      <guid isPermaLink="false">ph-1349594</guid>
+      <pubDate>Wed, 09 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your Android phone on your Mac, over Wi-Fi</description>
+      <content:encoded><![CDATA[<p>‏<b>تلفن Android شما در Mac، از طریق Wi-Fi</b></p><p><img src="https://ph-files.imgix.net/70d6be94-e4db-40eb-900c-9cbb9a6bceee.png?auto=format&amp;fit=max&amp;w=800" alt="Unison"/></p><p>‏Unison تلفن Android و Mac شما را از طریق Wi-Fi خود متصل می کند: فایل ها، اعلان ها، کلیپ بورد، تماس ها و صفحه نمایش شما. رایگان. بدون حساب، بدون ابر.</p><p>https://venu005.github.io/unison/</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
