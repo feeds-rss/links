@@ -5,8 +5,16 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 08 Dec 2026 19:33:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:40:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Buffy by Freebuff: ‏Your 100% free, unlimited personal AI assistant</title>
+      <link>https://freebuff.com/buffy</link>
+      <guid isPermaLink="false">ph-1344231</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your 100% free, unlimited personal AI assistant</description>
+      <content:encoded><![CDATA[<p>‏<b>Your 100% free, unlimited personal AI assistant</b></p><p><img src="https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format&amp;fit=max&amp;w=800" alt="Buffy by Freebuff"/></p><p>‏Buffy is the most powerful, but completely free, personal AI assistant. Buffy can connect to all your tools, shop on your behalf, schedule tasks, and proactively help you get more work done.</p><p>‏Buffy is also built directly into Freebuff, allowing it to delegate and manage your complex coding tasks, chats, and more.</p><p>‏Buffy is available on iOS/Android, web, and desktop.</p><p>‏Check out Buffy at freebuff.com</p><p>https://freebuff.com/buffy</p>]]></content:encoded>
+    </item>
     <item>
       <title>Evals by Agnost AI: ‏Self-maintaining evals for your AI agents</title>
       <link>https://agnost.ai/evals</link>
@@ -30,14 +38,6 @@
       <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
       <description>Claude Design alternative</description>
       <content:encoded><![CDATA[<p>‏<b>Claude Design alternative</b></p><p><img src="https://ph-files.imgix.net/d9003319-4dde-4b4d-a10d-b033278e270b.png?auto=format&amp;fit=max&amp;w=800" alt="MagicOS by Magic Patterns"/></p><p>‏Build the right thing for your customers. Connect your agents and codebase. Plan, explore, and prototype with your team.</p><p>https://magicpatterns.com/magicos</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Buffy by Freebuff: ‏Your 100% free, unlimited personal AI assistant</title>
-      <link>https://freebuff.com/buffy</link>
-      <guid isPermaLink="false">ph-1344231</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Your 100% free, unlimited personal AI assistant</description>
-      <content:encoded><![CDATA[<p>‏<b>Your 100% free, unlimited personal AI assistant</b></p><p><img src="https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format&amp;fit=max&amp;w=800" alt="Buffy by Freebuff"/></p><p>‏Buffy is the most powerful, but completely free, personal AI assistant. Buffy can connect to all your tools, shop on your behalf, schedule tasks, and proactively help you get more work done.</p><p>‏Buffy is also built directly into Freebuff, allowing it to delegate and manage your complex coding tasks, chats, and more.</p><p>‏Buffy is available on iOS/Android, web, and desktop.</p><p>‏Check out Buffy at freebuff.com</p><p>https://freebuff.com/buffy</p>]]></content:encoded>
     </item>
     <item>
       <title>OfinTech Desk 2.0: ‏Accounting workspace for computing based on your books</title>
@@ -96,12 +96,12 @@
       <content:encoded><![CDATA[<p>‏<b>High-quality coding agent work for $10 / month</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/9de690dd-f53f-4e77-ba5e-90cbc99516c2/a55b0e194f3e9f26c91fbebd6f9f59aa4018739c7e263d358d24730e38f5fa53.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Weave Code Max"/></p><p>‏Frontier models keep getting more expensive. Most coding work no longer needs them. Weave Code Max is a $10/month plan that runs your coding agent on open-source models, with Weave Router picking the best one for each prompt. It works in Claude Code, Codex, Cursor, GitHub Copilot CLI, OpenCode and Pi. Your first month is free with $50 in usage. Set up with one command: npx [@weave](https://www.producthunt.com/@weave)-os/router</p><p>https://router.weaveos.com/start?plan=max&amp;utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=weave-code-max-ph</p>]]></content:encoded>
     </item>
     <item>
-      <title>Cohere Transcribe 2: ‏Top open-weight ASR with word timestamps and a 450M Nano</title>
-      <link>https://cohere.com/blog/transcribe-2</link>
-      <guid isPermaLink="false">ph-1347906</guid>
+      <title>Exaflop by Luminal: ‏Launch a swarm of coding agents that check their work.</title>
+      <link>https://exaflop.luminal.cloud/</link>
+      <guid isPermaLink="false">ph-1349157</guid>
       <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Top open-weight ASR with word timestamps and a 450M Nano</description>
-      <content:encoded><![CDATA[<p>‏<b>Top open-weight ASR with word timestamps and a 450M Nano</b></p><p><img src="https://ph-files.imgix.net/0edf9bfc-169b-44fb-89ee-edbf53de5f7c.png?auto=format&amp;fit=max&amp;w=800" alt="Cohere Transcribe 2"/></p><p>‏Cohere Transcribe 2 has the lowest English word error rate of any open-weight model. It now comes with a 450M Nano model and word-level timestamps.</p><p>https://cohere.com/blog/transcribe-2</p>]]></content:encoded>
+      <description>Launch a swarm of coding agents that check their work.</description>
+      <content:encoded><![CDATA[<p>‏<b>Launch a swarm of coding agents that check their work.</b></p><p><img src="https://ph-files.imgix.net/08e149bd-23f1-477f-8ad6-7a388516829f.svg?auto=format&amp;fit=max&amp;w=800" alt="Exaflop by Luminal"/></p><p>‏Give Exaflop your hardest problem and define what success looks like. Exaflop launches dozens of coding agents in parallel on Luminal Cloud to tackle the problem. The agents test their solutions against the outcome you set.</p><p>https://exaflop.luminal.cloud/</p>]]></content:encoded>
     </item>
     <item>
       <title>Callhome by Casco: ‏Test webhooks without leaving your coding agent</title>
@@ -112,6 +112,14 @@
       <content:encoded><![CDATA[<p>‏<b>Test webhooks without leaving your coding agent</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/d0503882-b8ce-4fdb-9337-9acd31e3e764/a445df7dab00e0752ce8d24d4673a4c764ca353730362f8d11b5cfafb04b6684.png?auto=format&amp;fit=max&amp;w=800" alt="Callhome by Casco"/></p><p>‏Test webhooks and capture callbacks without leaving your coding agent. Callhome gives Claude Code, Cursor and Codex public HTTP, HTTPS and DNS endpoints to receive callbacks, inspect headers and payloads, and configure mock HTTP responses or DNS answers. Wait for matching callbacks instead of polling or checking a browser. Open source. Free hosted service with no signup or API key, or self-host with Apache-2.0.</p><p>https://callhome.dev</p>]]></content:encoded>
     </item>
     <item>
+      <title>Cohere Transcribe 2: ‏Top open-weight ASR with word timestamps and a 450M Nano</title>
+      <link>https://cohere.com/blog/transcribe-2</link>
+      <guid isPermaLink="false">ph-1347906</guid>
+      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Top open-weight ASR with word timestamps and a 450M Nano</description>
+      <content:encoded><![CDATA[<p>‏<b>Top open-weight ASR with word timestamps and a 450M Nano</b></p><p><img src="https://ph-files.imgix.net/0edf9bfc-169b-44fb-89ee-edbf53de5f7c.png?auto=format&amp;fit=max&amp;w=800" alt="Cohere Transcribe 2"/></p><p>‏Cohere Transcribe 2 has the lowest English word error rate of any open-weight model. It now comes with a 450M Nano model and word-level timestamps.</p><p>https://cohere.com/blog/transcribe-2</p>]]></content:encoded>
+    </item>
+    <item>
       <title>Postatron: ‏Let your AI agent run your social media on 8 platforms</title>
       <link>https://postatron.com</link>
       <guid isPermaLink="false">ph-1347937</guid>
@@ -120,12 +128,12 @@
       <content:encoded><![CDATA[<p>‏<b>Let your AI agent run your social media on 8 platforms</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/50847599-1c2c-4c25-b187-0f2cf727b2e3/f871f69c831bc12984cdfc395d1a6d10c33611ef6bac6df396dc5d0a77e8469b.png?auto=format&amp;fit=max&amp;w=800" alt="Postatron"/></p><p>‏Postatron lets your AI agent run your social media. Connect Claude, ChatGPT, Cursor, Claude Code or Codex with one MCP URL and just ask: post to X, Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads and Bluesky, fill your queues for the week, find out what worked, answer comments and DMs, or turn comments into DMs. The dashboard does it all too, with a REST API, CLI and webhooks for developers. 7-day free trial.</p><p>https://postatron.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Exaflop by Luminal: ‏Launch a swarm of coding agents that check their work.</title>
-      <link>https://exaflop.luminal.cloud/</link>
-      <guid isPermaLink="false">ph-1349157</guid>
+      <title>Signal: ‏Turn one customer interview into a full case study campaign </title>
+      <link>https://signal.vouchfor.com/</link>
+      <guid isPermaLink="false">ph-1349009</guid>
       <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Launch a swarm of coding agents that check their work.</description>
-      <content:encoded><![CDATA[<p>‏<b>Launch a swarm of coding agents that check their work.</b></p><p><img src="https://ph-files.imgix.net/08e149bd-23f1-477f-8ad6-7a388516829f.svg?auto=format&amp;fit=max&amp;w=800" alt="Exaflop by Luminal"/></p><p>‏Give Exaflop your hardest problem and define what success looks like. Exaflop launches dozens of coding agents in parallel on Luminal Cloud to tackle the problem. The agents test their solutions against the outcome you set.</p><p>https://exaflop.luminal.cloud/</p>]]></content:encoded>
+      <description>Turn one customer interview into a full case study campaign </description>
+      <content:encoded><![CDATA[<p>‏<b>Turn one customer interview into a full case study campaign </b></p><p><img src="https://ph-files.imgix.net/0f1859bb-a2d5-4230-924f-0c27d6364cc5.png?auto=format&amp;fit=max&amp;w=800" alt="Signal"/></p><p>‏Record one customer conversation. Signal writes the case study, cuts the video clips and drafts the social posts, all on brand and in your voice. You approve what ships. No agency, no editing backlog, no chasing quotes. 14-day free trial.</p><p>https://signal.vouchfor.com/</p>]]></content:encoded>
     </item>
     <item>
       <title>Reflex Workflows: ‏Build AI workflows into the software that runs your business</title>
@@ -134,14 +142,6 @@
       <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
       <description>Build AI workflows into the software that runs your business</description>
       <content:encoded><![CDATA[<p>‏<b>Build AI workflows into the software that runs your business</b></p><p><img src="https://ph-files.imgix.net/1351e4aa-50b4-4335-bf29-61b23fce740d.png?auto=format&amp;fit=max&amp;w=800" alt="Reflex Workflows"/></p><p>‏Reflex Workflows lets you build automations and agents for business processes your team uses every day. People and AI agents work side-by-side, within systems you already use. That makes it possible to automate the work that falls between systems, even when it follows rules unique to your business. Your team can serve more customers and take on more complex work without spending more of the day coordinating it.</p><p>https://reflex.dev/workflows/</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Signal: ‏Turn one customer interview into a full case study campaign </title>
-      <link>https://signal.vouchfor.com/</link>
-      <guid isPermaLink="false">ph-1349009</guid>
-      <pubDate>Tue, 08 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Turn one customer interview into a full case study campaign </description>
-      <content:encoded><![CDATA[<p>‏<b>Turn one customer interview into a full case study campaign </b></p><p><img src="https://ph-files.imgix.net/0f1859bb-a2d5-4230-924f-0c27d6364cc5.png?auto=format&amp;fit=max&amp;w=800" alt="Signal"/></p><p>‏Record one customer conversation. Signal writes the case study, cuts the video clips and drafts the social posts, all on brand and in your voice. You approve what ships. No agency, no editing backlog, no chasing quotes. 14-day free trial.</p><p>https://signal.vouchfor.com/</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
