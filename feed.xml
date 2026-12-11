@@ -5,143 +5,143 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:10:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:20:11 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Programmable Tooltip for Mac: ‏Select text and instantly run any custom action you created</title>
-      <link>https://programmabletooltip.com</link>
-      <guid isPermaLink="false">ph-1353201</guid>
+      <title>Kilo Desktop: ‏عوامل کدنویسی را در کنار هم در یک پنجره اجرا کنید</title>
+      <link>https://kilo.ai/desktop</link>
+      <guid isPermaLink="false">ph-1305582</guid>
       <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Select text and instantly run any custom action you created</description>
-      <content:encoded><![CDATA[<p>‏<b>Select text and instantly run any custom action you created</b></p><p><img src="https://ph-files.imgix.net/97c3c88e-2891-465a-a4ee-33caef8300f4.png?auto=format&amp;fit=max&amp;w=800" alt="Programmable Tooltip for Mac"/></p><p>‏Select text in any Mac app, press a shortcut, and run the action you programmed. Free and open source.</p><p>‏Programmable Tooltip puts the right action one shortcut away from any text you select. Open the ticket, read the timestamp, translate the sentence. No copying, no switching tabs, no retyping.</p><p>https://programmabletooltip.com</p>]]></content:encoded>
+      <description>Run coding agents side by side in one window</description>
+      <content:encoded><![CDATA[<p>‏<b>عوامل کدنویسی را در کنار هم در یک پنجره اجرا کنید</b></p><p><img src="https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Kilo Desktop"/></p><p>‏عامل پشت توکن های 10T+ در ماه، اکنون یک برنامه دسکتاپ برای کد و داده است. بیش از 500 مدل با نرخ ارائه‌دهنده، یا یکی که روی لپ‌تاپ شما اجرا می‌شود. به علاوه، دسترسی بومی به 19000 بسته بررسی شده و کاتالوگ مدل آناکوندا.</p><p>https://kilo.ai/desktop</p>]]></content:encoded>
     </item>
     <item>
-      <title>Smooth AI: ‏Real-time AI for global professionals</title>
-      <link>https://www.trysmooth.ai</link>
-      <guid isPermaLink="false">ph-1313526</guid>
+      <title>Bond: ‏مدیر هوش مصنوعی برای کار شما</title>
+      <link>https://bondapp.io</link>
+      <guid isPermaLink="false">ph-1351243</guid>
       <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Real-time AI for global professionals</description>
-      <content:encoded><![CDATA[<p>‏<b>Real-time AI for global professionals</b></p><p><img src="https://ph-files.imgix.net/880d7b3d-1b61-4eeb-a03a-c64e06299f2f.png?auto=format&amp;fit=max&amp;w=800" alt="Smooth AI"/></p><p>‏Smooth AI instantly supercharges how global professionals communicate in meetings. Trusted by 20,000+ professionals across 100+ companies, including Meta, Amazon, Netflix, and MongoDB.</p><p>‏Get up to 200 free minutes. No credit card required.</p><p>https://www.trysmooth.ai</p>]]></content:encoded>
+      <description>The AI manager for your work</description>
+      <content:encoded><![CDATA[<p>‏<b>مدیر هوش مصنوعی برای کار شما</b></p><p><img src="https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format&amp;fit=max&amp;w=800" alt="Bond"/></p><p>‏Never worry about forgetting something at work again. Bond automatically turns your emails, Slack messages, and meeting notes into one prioritized to-do list that updates itself throughout the day. از آماده کردن شما برای جلسات گرفته تا تهیه پیش نویس پیگیری و واگذاری وظایف به عوامل هوش مصنوعی یا اعضای تیم، باند بار ذهنی مدیریت کار را از روی ظرف شما برمی دارد.</p><p>https://bondapp.io</p>]]></content:encoded>
     </item>
     <item>
-      <title>SendMQ: ‏One API for background jobs and webhooks</title>
-      <link>https://sendmq.com</link>
-      <guid isPermaLink="false">ph-1352505</guid>
-      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>One API for background jobs and webhooks</description>
-      <content:encoded><![CDATA[<p>‏<b>One API for background jobs and webhooks</b></p><p><img src="https://ph-files.imgix.net/8271c6ad-1937-492a-a7f5-a3b89d9aca8c.png?auto=format&amp;fit=max&amp;w=800" alt="SendMQ"/></p><p>‏Build products, not infrastructure. SendMQ simplifies background jobs, webhook delivery, and scheduling through a single API. Execute asynchronous tasks, schedule HTTP requests, automatically retry failures, and monitor every execution from one dashboard. Less infrastructure to maintain, more time to ship.</p><p>https://sendmq.com</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Ideogram 4.6 Dev: ‏Open-weights image editing model you can run on 24 GB</title>
-      <link>https://ideogram.ai/models/4.6-dev</link>
-      <guid isPermaLink="false">ph-1352597</guid>
-      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-weights image editing model you can run on 24 GB</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-weights image editing model you can run on 24 GB</b></p><p><img src="https://ph-files.imgix.net/f9f4ccaa-df30-4c59-bf35-ba1332176dd5.png?auto=format&amp;fit=max&amp;w=800" alt="Ideogram 4.6 Dev"/></p><p>‏Ideogram 4.6 Dev is an open-weights, 9.3B-parameter image editing model. Describe a change in one sentence and it edits the image while keeping the rest as it was. It also generates images from text at up to 4096 x 4096. Quantized fp8 and nf4 versions fit on a 24 GB GPU. Free to run yourself if annual revenue is under US$1 million; hosted or API services need a separate agreement.</p><p>https://ideogram.ai/models/4.6-dev</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Laminary: ‏Each team's AI sees pending, in progress, and complete code</title>
-      <link>https://laminary.dev/?ref=producthunt</link>
-      <guid isPermaLink="false">ph-1352275</guid>
-      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Each team's AI sees pending, in progress, and complete code</description>
-      <content:encoded><![CDATA[<p>‏<b>Each team's AI sees pending, in progress, and complete code</b></p><p><img src="https://ph-files.imgix.net/9ae0e8ef-2ef8-46c5-9c9b-174dc377a0d4.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Laminary"/></p><p>‏When everyone on a small team works with their own AI (Claude, Cursor, ChatGPT), the AIs don't know about each other. Two of them redo the same task, a decision made in one chat is missing in the next, and when one runs out of tokens the work starts over.</p><p>‏Laminary connects them. Before an AI starts, it sees what's already in progress. It hands off where it stopped and knows the team's decisions. You see it all in one calm control room.</p><p>https://laminary.dev/?ref=producthunt</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Crew Chief: ‏Claude Code as a manager that picks the best model per task</title>
-      <link>https://crewchief-bay.vercel.app/</link>
-      <guid isPermaLink="false">ph-1351563</guid>
-      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Claude Code as a manager that picks the best model per task</description>
-      <content:encoded><![CDATA[<p>‏<b>Claude Code as a manager that picks the best model per task</b></p><p><img src="https://ph-files.imgix.net/71fd3216-6139-41cf-b8eb-57dfd7c1e00c.svg?auto=format&amp;fit=max&amp;w=800" alt="Crew Chief"/></p><p>‏Crew Chief turns Claude Code into a team with a manager. It writes the plan, stops for your OK, then hands each job to the cheapest model that can do it: Haiku searches, Sonnet builds, Opus takes the hard bugs. Eleven agents, one approval gate, two commands to install. Free and open source.</p><p>https://crewchief-bay.vercel.app/</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Sky by SKYLARK: ‏Your AI travel concierge for luxury hotels</title>
-      <link>https://chat.skylark.com</link>
-      <guid isPermaLink="false">ph-1348909</guid>
-      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Your AI travel concierge for luxury hotels</description>
-      <content:encoded><![CDATA[<p>‏<b>Your AI travel concierge for luxury hotels</b></p><p><img src="https://ph-files.imgix.net/d7ec98f3-4e11-490c-b440-dfb5bd07cd07.png?auto=format&amp;fit=max&amp;w=800" alt="Sky by SKYLARK"/></p><p>‏Most AI knows a little about everything. Sky knows luxury hotels. It's SKYLARK's AI travel concierge, built on 12 years of luxury hotel expertise and relationships. Tell it where and roughly when, and it makes the call: one hotel, why it fits you, and the catch. Members get perks at over 4,000 hand-picked hotels and exclusive rates at select stays. You book from the chat, on SKYLARK, never on a third-party site. When Sky isn't sure, a real advisor steps in. Free with a SKYLARK account.</p><p>https://chat.skylark.com</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>AI Search Console by Writesonic: ‏Search Console for ChatGPT: from mention to conversion</title>
+      <title>AI Search Console by Writesonic: ‏کنسول جستجو برای ChatGPT: از ذکر تا تبدیل</title>
       <link>https://writesonic.com/blog/introducing-ai-search-console</link>
       <guid isPermaLink="false">ph-1353406</guid>
       <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
       <description>Search Console for ChatGPT: from mention to conversion</description>
-      <content:encoded><![CDATA[<p>‏<b>Search Console for ChatGPT: from mention to conversion</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/162de898-53e7-4e27-b436-3842fe7c3c50/dbe43130bba97c099eed0157cbd2d45ba63c29201f5b7d97158b661ac61dc966.png?auto=format&amp;fit=max&amp;w=800" alt="AI Search Console by Writesonic"/></p><p>‏Visibility is nice. Conversions pay the bills. AI Search Console puts your ChatGPT mentions and clicks from Business Hub next to your Writesonic AI visibility, then follows them to GA4 visits and conversions. One funnel, on every Writesonic plan.</p><p>https://writesonic.com/blog/introducing-ai-search-console</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>کنسول جستجو برای ChatGPT: از ذکر تا تبدیل</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/162de898-53e7-4e27-b436-3842fe7c3c50/dbe43130bba97c099eed0157cbd2d45ba63c29201f5b7d97158b661ac61dc966.png?auto=format&amp;fit=max&amp;w=800" alt="AI Search Console by Writesonic"/></p><p>‏دید خوب است تبدیل ها صورت حساب ها را پرداخت می کنند. کنسول جستجوی هوش مصنوعی، اشاره‌ها و کلیک‌های ChatGPT شما را از Business Hub در کنار قابلیت مشاهده هوش مصنوعی Writesonic قرار می‌دهد، سپس آنها را به بازدیدها و تبدیل‌های GA4 دنبال می‌کند. یک قیف، در هر طرح Writesonic.</p><p>https://writesonic.com/blog/introducing-ai-search-console</p>]]></content:encoded>
     </item>
     <item>
-      <title>camelRun by camelAI: ‏Spin up reliable AI agents fast. Any model. $0 when idle.</title>
-      <link>https://camelai.com/run?ref=producthunt</link>
-      <guid isPermaLink="false">ph-1352983</guid>
+      <title>Ideogram 4.6 Dev: ‏مدل ویرایش تصویر با وزن باز که می توانید با 24 گیگابایت اجرا کنید</title>
+      <link>https://ideogram.ai/models/4.6-dev</link>
+      <guid isPermaLink="false">ph-1352597</guid>
       <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Spin up reliable AI agents fast. Any model. $0 when idle.</description>
-      <content:encoded><![CDATA[<p>‏<b>Spin up reliable AI agents fast. Any model. $0 when idle.</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/b00abb83-9f16-4ea7-be63-6d02d019ec5f/ab1ce3ad7120ddf5cb455b9aca7494a0dd57d832dc917c225af30da6b9762816.png?auto=format&amp;fit=max&amp;w=800" alt="camelRun by camelAI"/></p><p>‏AI agents shouldn't die on deploy or burn money while they sleep. camelRun is an open-source runtime that gives each agent isolated state, files, and on-demand sandboxes. Keep your Anthropic or OpenAI SDK and use any model. Claude managed agents compatible.</p><p>https://camelai.com/run?ref=producthunt</p>]]></content:encoded>
+      <description>Open-weights image editing model you can run on 24 GB</description>
+      <content:encoded><![CDATA[<p>‏<b>مدل ویرایش تصویر با وزن باز که می توانید با 24 گیگابایت اجرا کنید</b></p><p><img src="https://ph-files.imgix.net/f9f4ccaa-df30-4c59-bf35-ba1332176dd5.png?auto=format&amp;fit=max&amp;w=800" alt="Ideogram 4.6 Dev"/></p><p>‏Ideogram 4.6 Dev یک مدل ویرایش تصویر با وزن باز و پارامتر 9.3B است. یک تغییر را در یک جمله توصیف کنید و تصویر را ویرایش می کند در حالی که بقیه را همانطور که بود نگه می دارد. همچنین تصاویر را از متن تا 4096 x 4096 تولید می کند. نسخه های fp8 و nf4 کوانتیزه شده روی یک GPU 24 گیگابایتی قرار می گیرند. اگر درآمد سالانه کمتر از 1 میلیون دلار باشد، می توانید خودتان را اداره کنید. سرویس های میزبان یا API نیاز به توافق جداگانه دارند.</p><p>https://ideogram.ai/models/4.6-dev</p>]]></content:encoded>
     </item>
     <item>
-      <title>baton: ‏Keep coding when one Claude subscription runs out</title>
-      <link>https://baton.kurnaz.dev</link>
-      <guid isPermaLink="false">ph-1352336</guid>
+      <title>Tavus PAL Portal: ‏کیوسک هوش مصنوعی حضوری که صحبت می کند، گوش می دهد و سفارش می گیرد</title>
+      <link>https://www.tavus.io/kiosk</link>
+      <guid isPermaLink="false">ph-1352678</guid>
       <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Keep coding when one Claude subscription runs out</description>
-      <content:encoded><![CDATA[<p>‏<b>Keep coding when one Claude subscription runs out</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/7fcaca49-6019-4ea7-aedd-e755379955e7/0e2b7ecc9dd9abd371c3798ab79247402184630b0966554328b6a6dce9b4a50a.png?auto=format&amp;fit=max&amp;w=800" alt="baton"/></p><p>‏baton is a free Mac menu bar app and CLI for people with more than one Claude subscription. It reads each account's 5-hour and weekly usage every minute. When the account you're on fills up, or Claude Code reports a limit, baton moves Claude Code to the account with the most room. Running sessions keep going, no restart. Claude Desktop follows when you're not using it. Logins stay in your Keychain, with no telemetry. Open source (MIT), signed and notarized by Apple.</p><p>https://baton.kurnaz.dev</p>]]></content:encoded>
+      <description>In-person AI kiosk that talks, listens and takes orders</description>
+      <content:encoded><![CDATA[<p>‏<b>کیوسک هوش مصنوعی حضوری که صحبت می کند، گوش می دهد و سفارش می گیرد</b></p><p><img src="https://ph-files.imgix.net/c2bb18a4-f587-45b8-b785-84a113beeb3f.png?auto=format&amp;fit=max&amp;w=800" alt="Tavus PAL Portal"/></p><p>‏PAL Portal یک کیوسک هوش مصنوعی حضوری از Tavus است. یک کاراکتر هوش مصنوعی قابل تنظیم روی یک صفحه نمایش لمسی شفاف 30 اینچی ظاهر می‌شود و با مهمانان به بیش از 42 زبان صحبت می‌کند، به سؤالات مربوط به محصولات و خط‌مشی‌های شما پاسخ می‌دهد، سفارش‌ها را می‌پذیرد، و افراد را بررسی می‌کند. میکروفون‌های جهت‌دار و دوربین عمق به آن کمک می‌کند تا افرادی که صحبت می‌کنند را دنبال کند. با هر نقطه فروش کار می کند. هیچ قیمتی منتشر نشده است و Tavus پس از یک تماس قیمت را اعلام می کند.</p><p>https://www.tavus.io/kiosk</p>]]></content:encoded>
     </item>
     <item>
-      <title>Paranormal Activity Monitor: ‏Kill what your agent left running on your Mac.</title>
-      <link>https://www.backspace.vision/paranormal-activity-monitor</link>
-      <guid isPermaLink="false">ph-1352607</guid>
-      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Kill what your agent left running on your Mac.</description>
-      <content:encoded><![CDATA[<p>‏<b>Kill what your agent left running on your Mac.</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/9c986e48-98de-4193-98eb-152c5c9d1040/4ee2073f2dfb0cc6eb32392e65f682e8bdbcb60ff2e369121523bd020dfd0883.png?auto=format&amp;fit=max&amp;w=800" alt="Paranormal Activity Monitor"/></p><p>‏A free macOS app that finds invisible simulators, Blender instances, and other background tasks your coding agents leave behind. Instantly see which project they belong to, check their CPU and RAM usage, and stop them if needed.</p><p>https://www.backspace.vision/paranormal-activity-monitor</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Trunk Dynamic CI: ‏Only run the jobs you need</title>
-      <link>https://trunk.io/dynamic-ci</link>
-      <guid isPermaLink="false">ph-1348360</guid>
-      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Only run the jobs you need</description>
-      <content:encoded><![CDATA[<p>‏<b>Only run the jobs you need</b></p><p><img src="https://ph-files.imgix.net/8efe3c74-2baa-412c-9156-cd7bb8da5557.png?auto=format&amp;fit=max&amp;w=800" alt="Trunk Dynamic CI"/></p><p>‏Dynamic CI decides on every push which jobs need to run and which ones can wait until merge.</p><p>https://trunk.io/dynamic-ci</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Nawtara: ‏Sheet Music Scanner with Quarter Tones</title>
-      <link>https://nawtara.com</link>
-      <guid isPermaLink="false">ph-1338534</guid>
-      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Sheet Music Scanner with Quarter Tones</description>
-      <content:encoded><![CDATA[<p>‏<b>Sheet Music Scanner with Quarter Tones</b></p><p><img src="https://ph-files.imgix.net/4c87794a-cf90-450a-8c80-4f125cc2e870.svg?auto=format&amp;fit=max&amp;w=800" alt="Nawtara"/></p><p>‏Nawtara reads printed sheet music from a photo or a PDF and plays it, note by note, so you can learn a piece by ear. It reads Western and Arabic notation and plays quarter tones exactly where they are written. Slow it down, loop a passage, change the instrument, and fix a bar the reader was unsure of. iPhone, iPad and Android. Five pages free.</p><p>https://nawtara.com</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Kilo Desktop: ‏Run coding agents side by side in one window</title>
-      <link>https://kilo.ai/install#desktop</link>
-      <guid isPermaLink="false">ph-1305582</guid>
-      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Run coding agents side by side in one window</description>
-      <content:encoded><![CDATA[<p>‏<b>Run coding agents side by side in one window</b></p><p><img src="https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Kilo Desktop"/></p><p>‏The agent behind 10T+ tokens a month, now a desktop app for code and data. 500+ models at provider rates, or one running on your laptop. Plus, native access to Anaconda's 19,000 vetted packages and model catalog.</p><p>https://kilo.ai/install#desktop</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Encore: ‏Let your agent ship to production in your own cloud</title>
+      <title>Encore: ‏اجازه دهید نماینده شما در فضای ابری شما به تولید برسد</title>
       <link>https://encore.dev</link>
       <guid isPermaLink="false">ph-1352551</guid>
       <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
       <description>Let your agent ship to production in your own cloud</description>
-      <content:encoded><![CDATA[<p>‏<b>Let your agent ship to production in your own cloud</b></p><p><img src="https://ph-files.imgix.net/b9d15816-850c-440e-a223-6038a6508711.png?auto=format&amp;fit=max&amp;w=800" alt="Encore"/></p><p>‏For teams shipping to AWS and GCP that want to move fast without losing control. Encore lets your coding agent add infrastructure in code, test it on real infrastructure locally, and deploy it to your own cloud, with no Terraform to write.</p><p>https://encore.dev</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>اجازه دهید نماینده شما در فضای ابری شما به تولید برسد</b></p><p><img src="https://ph-files.imgix.net/b9d15816-850c-440e-a223-6038a6508711.png?auto=format&amp;fit=max&amp;w=800" alt="Encore"/></p><p>‏برای تیم هایی که به AWS و GCP ارسال می کنند و می خواهند سریع بدون از دست دادن کنترل حرکت کنند. Encore به عامل برنامه نویسی شما اجازه می دهد زیرساخت را در کد اضافه کند، آن را در زیرساخت واقعی به صورت محلی آزمایش کند و آن را در فضای ابری خود بدون Terraform برای نوشتن مستقر کند.</p><p>https://encore.dev</p>]]></content:encoded>
     </item>
     <item>
-      <title>Mantle | Funding Round Calculator: ‏Model your next round in real time.</title>
+      <title>Ink: ‏با حفظ حقایق و معنی، شیب هوش مصنوعی را از متن حذف کنید.</title>
+      <link>https://ink.ego.ist</link>
+      <guid isPermaLink="false">ph-1350657</guid>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Remove AI slop from text while keeping facts and meaning.</description>
+      <content:encoded><![CDATA[<p>‏<b>با حفظ حقایق و معنی، شیب هوش مصنوعی را از متن حذف کنید.</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/973d6244-e2b1-424a-a658-0de47345feee/146d360ab07f6075ad9159be5226111d0cdbc7ec4b0d2d3cd5b5e660be803e80.png?auto=format&amp;fit=max&amp;w=800" alt="Ink"/></p><p>‏ایده های شما شایسته بهتر از شیب هوش مصنوعی هستند. Ink ایمیل‌ها، پست‌ها و گزارش‌ها را به زبانی واضح و طبیعی بازنویسی می‌کند، در عین حال نام‌ها، اعداد، تاریخ‌ها، نقل‌قول‌ها، نقل‌قول‌ها و پیوندها را بررسی می‌کند. میزان تغییر را انتخاب کنید و ویرایش‌ها را مرور کنید. از Ink در وب، iOS، ChatGPT یا Claude استفاده کنید.</p><p>https://ink.ego.ist</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dotmail by OpenAI: ‏به نماینده ChatGPT خود آدرس ایمیل خود را بدهید</title>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/</link>
+      <guid isPermaLink="false">ph-1351922</guid>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Give your ChatGPT agent its own email address</description>
+      <content:encoded><![CDATA[<p>‏<b>به نماینده ChatGPT خود آدرس ایمیل خود را بدهید</b></p><p><img src="https://ph-files.imgix.net/65dccfcc-fb08-4486-a64d-a56f0f239251.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Dotmail by OpenAI"/></p><p>‏آدرس ایمیل خود را به ChatGPT dot خود بدهید. وظایف، پیوست‌های ارسال‌شده یا CC دستیار هوش مصنوعی خود را در رشته‌های ایمیل محول کنید. نقطه شما می‌تواند کار را انجام دهد، به مکالمه‌ها پاسخ دهد و به‌روزرسانی‌ها را فعالانه برای شما ارسال کند - بدون اینکه صندوق ورودی خود را به ChatGPT متصل کنید.</p><p>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Smooth AI: ‏هوش مصنوعی بلادرنگ برای متخصصان جهانی</title>
+      <link>https://www.trysmooth.ai</link>
+      <guid isPermaLink="false">ph-1313526</guid>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Real-time AI for global professionals</description>
+      <content:encoded><![CDATA[<p>‏<b>هوش مصنوعی بلادرنگ برای متخصصان جهانی</b></p><p><img src="https://ph-files.imgix.net/880d7b3d-1b61-4eeb-a03a-c64e06299f2f.png?auto=format&amp;fit=max&amp;w=800" alt="Smooth AI"/></p><p>‏هوش مصنوعی صاف فوراً نحوه برقراری ارتباط حرفه ای های جهانی در جلسات را افزایش می دهد. مورد اعتماد بیش از 20000 متخصص در بیش از 100 شرکت، از جمله متا، آمازون، نتفلیکس و MongoDB.</p><p>‏تا 200 دقیقه رایگان دریافت کنید. بدون نیاز به کارت اعتباری</p><p>https://www.trysmooth.ai</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Gemini Minis: ‏مدل عاملی که برای حفظ حریم خصوصی و کار تیمی ساخته شده است</title>
+      <link>https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace</link>
+      <guid isPermaLink="false">ph-1352652</guid>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
+      <description>An agent model built for privacy and teamwork</description>
+      <content:encoded><![CDATA[<p>‏<b>مدل عاملی که برای حفظ حریم خصوصی و کار تیمی ساخته شده است</b></p><p><img src="https://ph-files.imgix.net/b3f4bbb9-8657-4eec-a120-9c6ab40a955f.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Gemini Minis"/></p><p>‏Minis در Google Workspace عوامل تخصصی هوش مصنوعی هستند که برای کارهای متمرکز ساخته شده‌اند و به صورت خصوصی برای شما (مینی‌های شخصی) یا در کنار تیم شما در زمان واقعی (تیم مینی‌ها) کار می‌کنند.</p><p>https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MiniMax Code: ‏مهار کد و عامل دسکتاپ برای کارایی توکن ساخته شده است</title>
+      <link>https://code.minimax.io/</link>
+      <guid isPermaLink="false">ph-1351803</guid>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Coding harness and desktop agent built for token efficiency</description>
+      <content:encoded><![CDATA[<p>‏<b>مهار کد و عامل دسکتاپ برای کارایی توکن ساخته شده است</b></p><p><img src="https://ph-files.imgix.net/bc058428-75cd-4e38-92e9-c4e055bd1599.png?auto=format&amp;fit=max&amp;w=800" alt="MiniMax Code"/></p><p>‏MiniMax Code یک مهار ترمینال دارای مجوز MIT (CLI، SDK، ACP) را با فضای کاری دسکتاپ و موبایل جفت می کند. از یک طرح MiniMax یا کلیدهای OpenAI، Anthropic یا Gemini خود برای اجرای وظایف کدنویسی، مرورگر و رسانه در حین کاهش سربار توکن استفاده کنید.</p><p>https://code.minimax.io/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Funding Round Calculator by Mantle: ‏دور بعدی خود را در زمان واقعی مدل کنید.</title>
       <link>https://equity.withmantle.com/tools/round-calculator</link>
       <guid isPermaLink="false">ph-1342434</guid>
       <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
       <description>Model your next round in real time.</description>
-      <content:encoded><![CDATA[<p>‏<b>Model your next round in real time.</b></p><p><img src="https://ph-files.imgix.net/fdc88f68-8c37-4dc0-8d56-bd8185c818a6.png?auto=format&amp;fit=max&amp;w=800" alt="Mantle | Funding Round Calculator"/></p><p>‏Model your next priced round in real time.</p><p>‏Built for startup founders who want to see dilution before they say yes to a term sheet, the Round Calculator replaces the hand-built spreadsheets many founders use today.</p><p>‏Import your cap table, see the pro forma update as you type, and compare up to five options per scenario. Every scenario recalculates as you go, so the numbers you bring to investors are ones you have already tested.</p><p>https://equity.withmantle.com/tools/round-calculator</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>دور بعدی خود را در زمان واقعی مدل کنید.</b></p><p><img src="https://ph-files.imgix.net/fdc88f68-8c37-4dc0-8d56-bd8185c818a6.png?auto=format&amp;fit=max&amp;w=800" alt="Funding Round Calculator by Mantle"/></p><p>‏دور قیمت بعدی خود را در زمان واقعی مدل کنید.</p><p>‏ماشین حساب گرد که برای بنیانگذاران استارت آپی ساخته شده است که می خواهند قبل از اینکه به برگه ترم بله بگویند، رقیق شدن را ببینند، ماشین حساب گرد جایگزین صفحات گسترده دست ساز می شود که امروزه بسیاری از بنیانگذاران از آن استفاده می کنند.</p><p>‏جدول cap خود را وارد کنید، به‌روزرسانی حرفه‌ای را در حین تایپ ببینید و حداکثر پنج گزینه را در هر سناریو مقایسه کنید. هر سناریو در حین حرکت مجدداً محاسبه می‌شود، بنابراین اعدادی که برای سرمایه‌گذاران آورده‌اید، اعدادی هستند که قبلاً آزمایش کرده‌اید.</p><p>https://equity.withmantle.com/tools/round-calculator</p>]]></content:encoded>
     </item>
     <item>
-      <title>Recap: ‏Open-source session replay that runs in your own Supabase</title>
-      <link>https://github.com/Scylark/recap</link>
+      <title>Trunk Dynamic CI: ‏فقط کارهایی را که نیاز دارید اجرا کنید</title>
+      <link>https://trunk.io/dynamic-ci</link>
+      <guid isPermaLink="false">ph-1348360</guid>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Only run the jobs you need</description>
+      <content:encoded><![CDATA[<p>‏<b>فقط کارهایی را که نیاز دارید اجرا کنید</b></p><p><img src="https://ph-files.imgix.net/8efe3c74-2baa-412c-9156-cd7bb8da5557.png?auto=format&amp;fit=max&amp;w=800" alt="Trunk Dynamic CI"/></p><p>‏Dynamic CI در هر فشار تصمیم می‌گیرد که کدام کارها باید اجرا شوند و کدام‌ها می‌توانند تا ادغام صبر کنند.</p><p>https://trunk.io/dynamic-ci</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Spark: ‏کتابخانه تصویری برای مک</title>
+      <link>https://sparkformac.com</link>
+      <guid isPermaLink="false">ph-1338494</guid>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Visual library for Mac</description>
+      <content:encoded><![CDATA[<p>‏<b>کتابخانه تصویری برای مک</b></p><p><img src="https://ph-files.imgix.net/af8cee93-8f33-479b-b8d9-3e7995070b48.png?auto=format&amp;fit=max&amp;w=800" alt="Spark"/></p><p>‏یک برنامه بومی مک برای تصاویر، ویدیوها و پیوندهایی که جمع آوری می کنید. از مرورگر، X، اینستاگرام، پینترست یا آیفون خود ذخیره کنید، سپس هر چیزی را بر اساس آنچه در تصویر یا رنگ آن است پیدا کنید. فایل ها در یک پوشه در مک شما باقی می مانند. یکبار 29 دلار</p><p>https://sparkformac.com</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Paranormal Activity Monitor: ‏آنچه را که عامل شما در مک شما در حال اجرا گذاشت، بکشید.</title>
+      <link>https://www.backspace.vision/paranormal-activity-monitor</link>
+      <guid isPermaLink="false">ph-1352607</guid>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Kill what your agent left running on your Mac.</description>
+      <content:encoded><![CDATA[<p>‏<b>آنچه را که عامل شما در مک شما در حال اجرا گذاشت، بکشید.</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/9c986e48-98de-4193-98eb-152c5c9d1040/4ee2073f2dfb0cc6eb32392e65f682e8bdbcb60ff2e369121523bd020dfd0883.png?auto=format&amp;fit=max&amp;w=800" alt="Paranormal Activity Monitor"/></p><p>‏یک برنامه macOS رایگان که شبیه‌سازهای نامرئی، نمونه‌های Blender و سایر وظایف پس‌زمینه‌ای را که عوامل برنامه‌نویسی شما پشت سر گذاشته‌اند، پیدا می‌کند. فوراً ببینید به کدام پروژه تعلق دارند، استفاده از CPU و RAM آنها را بررسی کنید و در صورت نیاز آنها را متوقف کنید.</p><p>https://www.backspace.vision/paranormal-activity-monitor</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Nothing Ear (note): ‏هدفون با جعبه شارژ که جلسات را ضبط می کند</title>
+      <link>https://us.nothing.tech/products/ear-note</link>
+      <guid isPermaLink="false">ph-1351541</guid>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Earbuds with a charging case that records meetings</description>
+      <content:encoded><![CDATA[<p>‏<b>هدفون با جعبه شارژ که جلسات را ضبط می کند</b></p><p><img src="https://ph-files.imgix.net/9b2e34f7-f48a-4a28-ba1a-462a4755ce29.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Nothing Ear (note)"/></p><p>‏یک یادداشت هوش مصنوعی و بهترین هدفون های Nothing در یک. خلاصه‌ها، خلاصه‌ها و وظایف در Essential، به علاوه صدای Hi-Res و باتری 24 ساعته.</p><p>https://us.nothing.tech/products/ear-note</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Playback: ‏پخش مجدد جلسه منبع باز که در Supabase خودتان اجرا می شود</title>
+      <link>https://github.com/Scylark/playback</link>
       <guid isPermaLink="false">ph-1352288</guid>
       <pubDate>Thu, 10 Dec 2026 00:01:00 -0800</pubDate>
       <description>Open-source session replay that runs in your own Supabase</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-source session replay that runs in your own Supabase</b></p><p><img src="https://ph-files.imgix.net/36595d1b-bea7-4f2a-bae1-2113174ac95c.png?auto=format&amp;fit=max&amp;w=800" alt="Recap"/></p><p>‏See how people really use your website or React Native app, with replays, tap heatmaps, funnels and an AI-ready summary of any session. It runs in your own Supabase, so the data stays in your database. Free and MIT-licensed.</p><p>https://github.com/Scylark/recap</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>پخش مجدد جلسه منبع باز که در Supabase خودتان اجرا می شود</b></p><p><img src="https://ph-files.imgix.net/622641bb-7681-426c-a274-b93f4db8f10d.png?auto=format&amp;fit=max&amp;w=800" alt="Playback"/></p><p>‏مشاهده کنید که مردم واقعاً چگونه از وب‌سایت یا برنامه React Native شما استفاده می‌کنند، با بازپخش، نقشه‌های حرارتی ضربه بزنید، قیف‌ها و خلاصه‌ای آماده برای هوش مصنوعی هر جلسه. آن را در Supabase خود شما اجرا می شود، بنابراین داده ها در پایگاه داده شما باقی می ماند. رایگان و دارای مجوز MIT.</p><p>https://github.com/Scylark/playback</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
